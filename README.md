@@ -1,0 +1,15 @@
+# Bibliothèque de composants dashboard (21st.dev)
+
+Chaque jour, 2 composants sont récupérés automatiquement sur [21st.dev](https://21st.dev) (quota gratuit : 2 récupérations par jour). Ils sont choisis pour des dashboards de :
+
+- **KPIs de téléphonie / centre d'appels** : QS, abandons, occupation, productivité
+- **Rentabilité financière et chiffre d'affaires**
+
+Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. La procédure suivie chaque jour est décrite dans [ROUTINE.md](ROUTINE.md). L'index qui sert à éviter les doublons est [index.json](index.json).
+
+## Catalogue
+
+| Date | Composant | Catégories | Auteur | Dossier |
+|---|---|---|---|---|
+| 2026-10-07 | Charts & KPI Cards | KPI · Graphiques | @uvain | [revenue-charts-kpi](components/2026-10-07_revenue-charts-kpi) |
+| 2026-10-07 | Progress Metric Card | KPI · Graphiques | @makviesainte | [progress-metric-card](components/2026-10-07_progress-metric-card) |

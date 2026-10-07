@@ -1,0 +1,24 @@
+{
+  "components": [
+    {
+      "id": 33507,
+      "name": "Charts & KPI Cards",
+      "slug": "revenue-charts-kpi",
+      "author": "uvain",
+      "date": "2026-10-07",
+      "folder": "components/2026-10-07_revenue-charts-kpi",
+      "categories": ["kpi", "charts"],
+      "url": "https://21st.dev/@uvain/components/revenue-charts-kpi"
+    },
+    {
+      "id": 15024,
+      "name": "Progress Metric Card",
+      "slug": "progress-metric-card",
+      "author": "makviesainte",
+      "date": "2026-10-07",
+      "folder": "components/2026-10-07_progress-metric-card",
+      "categories": ["kpi", "charts"],
+      "url": "https://21st.dev/@makviesainte/components/progress-metric-card"
+    }
+  ]
+}
