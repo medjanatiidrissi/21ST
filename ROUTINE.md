@@ -23,7 +23,8 @@ Choisir les composants pour **équilibrer** le catalogue. On regarde les catégo
 1. Lire `index.json` et lister les `id` déjà récupérés.
 2. Avec l'outil `search` de 21st.dev (`type: "component"`, `limit: 20`), faire 2 ou 3 recherches ciblées sur les catégories sous-représentées. Exemples de requêtes : « call center dashboard », « data table sorting filter », « date range picker », « gauge chart », « funnel chart », « dashboard sidebar », « heatmap », « revenue profit margin ».
 3. Écarter les composants dont l'`id` est déjà dans `index.json`. Écarter aussi les composants marketing ou landing page, ceux au style trop exotique (rétro, 8-bit…) et les doublons fonctionnels.
-4. Choisir les 2 meilleurs candidats, puis appeler `get_component` pour chacun.
+4. Appeler `get_usage` **avant** toute récupération et lire `freeRetrievalsRemaining` : s'il vaut 0, s'arrêter et le signaler ; s'il vaut 1, ne récupérer qu'un seul composant.
+   Choisir les 2 meilleurs candidats, puis appeler `get_component` **l'un après l'autre** (jamais en parallèle) et relire `quota.remaining` après chaque appel.
    - Si `structuredContent.locked = true` ou `found = false`, ne pas réessayer en boucle : prendre le candidat suivant tant qu'il reste du quota (`quota.remaining`).
    - Si le quota est à 0 avant d'avoir 2 composants, sauvegarder ce qui a été obtenu et s'arrêter.
 5. Pour chaque composant, créer `components/AAAA-MM-JJ_<slug>/` avec :
