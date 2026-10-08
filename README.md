@@ -13,3 +13,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 |---|---|---|---|---|
 | 2026-10-07 | Charts & KPI Cards | KPI · Graphiques | @uvain | [revenue-charts-kpi](components/2026-10-07_revenue-charts-kpi) |
 | 2026-10-07 | Progress Metric Card | KPI · Graphiques | @makviesainte | [progress-metric-card](components/2026-10-07_progress-metric-card) |
+| 2026-10-08 | Data Table | Tableaux | @wensity | [data-table](components/2026-10-08_data-table) |

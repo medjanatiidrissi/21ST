@@ -7,7 +7,10 @@
       "author": "uvain",
       "date": "2026-10-07",
       "folder": "components/2026-10-07_revenue-charts-kpi",
-      "categories": ["kpi", "charts"],
+      "categories": [
+        "kpi",
+        "charts"
+      ],
       "url": "https://21st.dev/@uvain/components/revenue-charts-kpi"
     },
     {
@@ -17,8 +20,23 @@
       "author": "makviesainte",
       "date": "2026-10-07",
       "folder": "components/2026-10-07_progress-metric-card",
-      "categories": ["kpi", "charts"],
+      "categories": [
+        "kpi",
+        "charts"
+      ],
       "url": "https://21st.dev/@makviesainte/components/progress-metric-card"
+    },
+    {
+      "id": 31861,
+      "name": "Data Table",
+      "slug": "data-table",
+      "author": "wensity",
+      "date": "2026-10-08",
+      "folder": "components/2026-10-08_data-table",
+      "categories": [
+        "tables"
+      ],
+      "url": "https://21st.dev/@wensity/components/data-table"
     }
   ]
 }
