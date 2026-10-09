@@ -14,3 +14,5 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-07 | Charts & KPI Cards | KPI · Graphiques | @uvain | [revenue-charts-kpi](components/2026-10-07_revenue-charts-kpi) |
 | 2026-10-07 | Progress Metric Card | KPI · Graphiques | @makviesainte | [progress-metric-card](components/2026-10-07_progress-metric-card) |
 | 2026-10-08 | Data Table | Tableaux | @wensity | [data-table](components/2026-10-08_data-table) |
+| 2026-10-09 | Date Range Picker | Navigation | @kuratlielia | [date-range-picker](components/2026-10-09_date-range-picker) |
+| 2026-10-09 | Radial Chart | Graphiques | @arihantcodes_1f7b8c4d | [radial-chart](components/2026-10-09_radial-chart) |

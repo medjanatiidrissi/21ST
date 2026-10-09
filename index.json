@@ -37,6 +37,30 @@
         "tables"
       ],
       "url": "https://21st.dev/@wensity/components/data-table"
+    },
+    {
+      "id": 35052,
+      "name": "Date Range Picker",
+      "slug": "date-range-picker",
+      "author": "kuratlielia",
+      "date": "2026-10-09",
+      "folder": "components/2026-10-09_date-range-picker",
+      "categories": [
+        "navigation"
+      ],
+      "url": "https://21st.dev/@kuratlielia/components/date-range-picker"
+    },
+    {
+      "id": 28963,
+      "name": "Radial Chart",
+      "slug": "radial-chart",
+      "author": "arihantcodes_1f7b8c4d",
+      "date": "2026-10-09",
+      "folder": "components/2026-10-09_radial-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/radial-chart"
     }
   ]
 }
