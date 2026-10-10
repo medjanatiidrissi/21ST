@@ -61,6 +61,18 @@
         "charts"
       ],
       "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/radial-chart"
+    },
+    {
+      "id": 31454,
+      "name": "Sidebar",
+      "slug": "sidebar",
+      "author": "wensity",
+      "date": "2026-10-10",
+      "folder": "components/2026-10-10_sidebar",
+      "categories": [
+        "navigation"
+      ],
+      "url": "https://21st.dev/@wensity/components/sidebar"
     }
   ]
 }

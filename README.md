@@ -16,3 +16,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-08 | Data Table | Tableaux | @wensity | [data-table](components/2026-10-08_data-table) |
 | 2026-10-09 | Date Range Picker | Navigation | @kuratlielia | [date-range-picker](components/2026-10-09_date-range-picker) |
 | 2026-10-09 | Radial Chart | Graphiques | @arihantcodes_1f7b8c4d | [radial-chart](components/2026-10-09_radial-chart) |
+| 2026-10-10 | Sidebar | Navigation | @wensity | [sidebar](components/2026-10-10_sidebar) |
