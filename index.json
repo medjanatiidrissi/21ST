@@ -73,6 +73,31 @@
         "navigation"
       ],
       "url": "https://21st.dev/@wensity/components/sidebar"
+    },
+    {
+      "id": 25152,
+      "name": "Filterable Invoices Table",
+      "slug": "filterable-invoices-table",
+      "author": "olewandowski1",
+      "date": "2026-10-11",
+      "folder": "components/2026-10-11_filterable-invoices-table",
+      "categories": [
+        "tables"
+      ],
+      "url": "https://21st.dev/@olewandowski1/components/table-2"
+    },
+    {
+      "id": 3719,
+      "name": "Gauge",
+      "slug": "gauge",
+      "author": "designali-in",
+      "date": "2026-10-11",
+      "folder": "components/2026-10-11_gauge",
+      "categories": [
+        "kpi",
+        "charts"
+      ],
+      "url": "https://21st.dev/@designali-in/components/gauge-1"
     }
   ]
 }
