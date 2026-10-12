@@ -19,3 +19,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-10 | Sidebar | Navigation | @wensity | [sidebar](components/2026-10-10_sidebar) |
 | 2026-10-11 | Filterable Invoices Table | Tableaux | @olewandowski1 | [filterable-invoices-table](components/2026-10-11_filterable-invoices-table) |
 | 2026-10-11 | Gauge | KPI · Graphiques | @designali-in | [gauge](components/2026-10-11_gauge) |
+| 2026-10-12 | Revenue Bars Chart | Graphiques | @olewandowski1 | [revenue-bars-chart](components/2026-10-12_revenue-bars-chart) |

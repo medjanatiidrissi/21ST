@@ -98,6 +98,18 @@
         "charts"
       ],
       "url": "https://21st.dev/@designali-in/components/gauge-1"
+    },
+    {
+      "id": 29223,
+      "name": "Revenue Bars Chart",
+      "slug": "revenue-bars-chart",
+      "author": "olewandowski1",
+      "date": "2026-10-12",
+      "folder": "components/2026-10-12_revenue-bars-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@olewandowski1/components/charts-1"
     }
   ]
 }
