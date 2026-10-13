@@ -110,6 +110,31 @@
         "charts"
       ],
       "url": "https://21st.dev/@olewandowski1/components/charts-1"
+    },
+    {
+      "id": 34508,
+      "name": "Sparkline",
+      "slug": "sparkline",
+      "author": "appica-dev",
+      "date": "2026-10-13",
+      "folder": "components/2026-10-13_sparkline",
+      "categories": [
+        "kpi",
+        "charts"
+      ],
+      "url": "https://21st.dev/@appica-dev/components/sparkline"
+    },
+    {
+      "id": 10127,
+      "name": "Funnel Chart",
+      "slug": "funnel-chart",
+      "author": "bklitai",
+      "date": "2026-10-13",
+      "folder": "components/2026-10-13_funnel-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@bklitai/components/funnel-chart"
     }
   ]
 }
