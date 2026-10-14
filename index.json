@@ -135,6 +135,18 @@
         "charts"
       ],
       "url": "https://21st.dev/@bklitai/components/funnel-chart"
+    },
+    {
+      "id": 22177,
+      "name": "Complex Data Table",
+      "slug": "complex-data-table",
+      "author": "felipemenezes098",
+      "date": "2026-10-14",
+      "folder": "components/2026-10-14_complex-data-table",
+      "categories": [
+        "tables"
+      ],
+      "url": "https://21st.dev/@felipemenezes098/components/table-20"
     }
   ]
 }
