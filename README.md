@@ -23,3 +23,5 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-13 | Sparkline | KPI · Graphiques | @appica-dev | [sparkline](components/2026-10-13_sparkline) |
 | 2026-10-13 | Funnel Chart | Graphiques | @bklitai | [funnel-chart](components/2026-10-13_funnel-chart) |
 | 2026-10-14 | Complex Data Table | Tableaux | @felipemenezes098 | [complex-data-table](components/2026-10-14_complex-data-table) |
+| 2026-10-15 | Insight Cards | KPI | @arihantcodes_1f7b8c4d | [insight-cards](components/2026-10-15_insight-cards) |
+| 2026-10-15 | Filter Toolbar | Navigation | @kuratlielia | [filter-toolbar](components/2026-10-15_filter-toolbar) |

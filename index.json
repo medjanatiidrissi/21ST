@@ -147,6 +147,30 @@
         "tables"
       ],
       "url": "https://21st.dev/@felipemenezes098/components/table-20"
+    },
+    {
+      "id": 29167,
+      "name": "Insight Cards",
+      "slug": "insight-cards",
+      "author": "arihantcodes_1f7b8c4d",
+      "date": "2026-10-15",
+      "folder": "components/2026-10-15_insight-cards",
+      "categories": [
+        "kpi"
+      ],
+      "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/insight-cards"
+    },
+    {
+      "id": 35030,
+      "name": "Filter Toolbar",
+      "slug": "filter-toolbar",
+      "author": "kuratlielia",
+      "date": "2026-10-15",
+      "folder": "components/2026-10-15_filter-toolbar",
+      "categories": [
+        "navigation"
+      ],
+      "url": "https://21st.dev/@kuratlielia/components/filter-toolbar"
     }
   ]
 }
