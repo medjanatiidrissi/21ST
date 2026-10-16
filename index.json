@@ -171,6 +171,19 @@
         "navigation"
       ],
       "url": "https://21st.dev/@kuratlielia/components/filter-toolbar"
+    },
+    {
+      "id": 30176,
+      "name": "Earnings Donut Chart",
+      "slug": "earnings-donut-chart",
+      "author": "shadcnspace",
+      "date": "2026-10-16",
+      "folder": "components/2026-10-16_earnings-donut-chart",
+      "categories": [
+        "charts",
+        "kpi"
+      ],
+      "url": "https://21st.dev/@shadcnspace/components/chart-02"
     }
   ]
 }
