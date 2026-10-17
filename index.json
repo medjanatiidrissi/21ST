@@ -184,6 +184,26 @@
         "kpi"
       ],
       "url": "https://21st.dev/@shadcnspace/components/chart-02"
+    },
+    {
+      "id": 30140,
+      "name": "Area Chart",
+      "slug": "area-chart",
+      "author": "arihantcodes_1f7b8c4d",
+      "date": "2026-10-17",
+      "folder": "components/2026-10-17_area-chart",
+      "categories": ["charts"],
+      "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/area-chart"
+    },
+    {
+      "id": 28204,
+      "name": "Calendar Heatmap",
+      "slug": "calendar-heatmap",
+      "author": "arihantcodes_1f7b8c4d",
+      "date": "2026-10-17",
+      "folder": "components/2026-10-17_calendar-heatmap",
+      "categories": ["charts"],
+      "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/calendar-heatmap"
     }
   ]
 }

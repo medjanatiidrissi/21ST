@@ -26,3 +26,5 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-15 | Insight Cards | KPI | @arihantcodes_1f7b8c4d | [insight-cards](components/2026-10-15_insight-cards) |
 | 2026-10-15 | Filter Toolbar | Navigation | @kuratlielia | [filter-toolbar](components/2026-10-15_filter-toolbar) |
 | 2026-10-16 | Earnings Donut Chart | Graphiques · KPI | @shadcnspace | [earnings-donut-chart](components/2026-10-16_earnings-donut-chart) |
+| 2026-10-17 | Area Chart | Graphiques | @arihantcodes_1f7b8c4d | [area-chart](components/2026-10-17_area-chart) |
+| 2026-10-17 | Calendar Heatmap | Graphiques | @arihantcodes_1f7b8c4d | [calendar-heatmap](components/2026-10-17_calendar-heatmap) |
