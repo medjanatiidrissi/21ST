@@ -28,3 +28,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-16 | Earnings Donut Chart | Graphiques · KPI | @shadcnspace | [earnings-donut-chart](components/2026-10-16_earnings-donut-chart) |
 | 2026-10-17 | Area Chart | Graphiques | @arihantcodes_1f7b8c4d | [area-chart](components/2026-10-17_area-chart) |
 | 2026-10-17 | Calendar Heatmap | Graphiques | @arihantcodes_1f7b8c4d | [calendar-heatmap](components/2026-10-17_calendar-heatmap) |
+| 2026-10-18 | Streaming Data Rows | Tableaux | @rmahammad | [streaming-data-rows](components/2026-10-18_streaming-data-rows) |

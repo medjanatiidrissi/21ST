@@ -204,6 +204,16 @@
       "folder": "components/2026-10-17_calendar-heatmap",
       "categories": ["charts"],
       "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/calendar-heatmap"
+    },
+    {
+      "id": 29368,
+      "name": "Streaming Data Rows",
+      "slug": "streaming-data-rows",
+      "author": "rmahammad",
+      "date": "2026-10-18",
+      "folder": "components/2026-10-18_streaming-data-rows",
+      "categories": ["tables"],
+      "url": "https://21st.dev/@rmahammad/components/streaming-data-rows"
     }
   ]
 }
