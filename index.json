@@ -192,7 +192,9 @@
       "author": "arihantcodes_1f7b8c4d",
       "date": "2026-10-17",
       "folder": "components/2026-10-17_area-chart",
-      "categories": ["charts"],
+      "categories": [
+        "charts"
+      ],
       "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/area-chart"
     },
     {
@@ -202,7 +204,9 @@
       "author": "arihantcodes_1f7b8c4d",
       "date": "2026-10-17",
       "folder": "components/2026-10-17_calendar-heatmap",
-      "categories": ["charts"],
+      "categories": [
+        "charts"
+      ],
       "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/calendar-heatmap"
     },
     {
@@ -212,8 +216,36 @@
       "author": "rmahammad",
       "date": "2026-10-18",
       "folder": "components/2026-10-18_streaming-data-rows",
-      "categories": ["tables"],
+      "categories": [
+        "tables"
+      ],
       "url": "https://21st.dev/@rmahammad/components/streaming-data-rows"
+    },
+    {
+      "id": 29224,
+      "name": "Range Calendar With Presets",
+      "slug": "range-calendar-presets",
+      "author": "sean0205",
+      "date": "2026-10-19",
+      "folder": "components/2026-10-19_range-calendar-presets",
+      "categories": [
+        "navigation"
+      ],
+      "url": "https://21st.dev/@sean0205/components/c-calendar-16"
+    },
+    {
+      "id": 28770,
+      "name": "App Dashboard Layout",
+      "slug": "app-dashboard-layout",
+      "author": "shadcnstore",
+      "date": "2026-10-19",
+      "folder": "components/2026-10-19_app-dashboard-layout",
+      "categories": [
+        "navigation",
+        "kpi",
+        "charts"
+      ],
+      "url": "https://21st.dev/@shadcnstore/components/app-1"
     }
   ]
 }

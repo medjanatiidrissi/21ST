@@ -29,3 +29,5 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-17 | Area Chart | Graphiques | @arihantcodes_1f7b8c4d | [area-chart](components/2026-10-17_area-chart) |
 | 2026-10-17 | Calendar Heatmap | Graphiques | @arihantcodes_1f7b8c4d | [calendar-heatmap](components/2026-10-17_calendar-heatmap) |
 | 2026-10-18 | Streaming Data Rows | Tableaux | @rmahammad | [streaming-data-rows](components/2026-10-18_streaming-data-rows) |
+| 2026-10-19 | Range Calendar With Presets | Navigation | @sean0205 | [range-calendar-presets](components/2026-10-19_range-calendar-presets) |
+| 2026-10-19 | App Dashboard Layout | Navigation · KPI · Graphiques | @shadcnstore | [app-dashboard-layout](components/2026-10-19_app-dashboard-layout) |
