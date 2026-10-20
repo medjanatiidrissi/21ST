@@ -31,3 +31,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-18 | Streaming Data Rows | Tableaux | @rmahammad | [streaming-data-rows](components/2026-10-18_streaming-data-rows) |
 | 2026-10-19 | Range Calendar With Presets | Navigation | @sean0205 | [range-calendar-presets](components/2026-10-19_range-calendar-presets) |
 | 2026-10-19 | App Dashboard Layout | Navigation · KPI · Graphiques | @shadcnstore | [app-dashboard-layout](components/2026-10-19_app-dashboard-layout) |
+| 2026-10-20 | Data Table (bulk actions) | Tableaux | @uvain | [data-table-bulk-actions](components/2026-10-20_data-table-bulk-actions) |

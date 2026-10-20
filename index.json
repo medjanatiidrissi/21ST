@@ -246,6 +246,18 @@
         "charts"
       ],
       "url": "https://21st.dev/@shadcnstore/components/app-1"
+    },
+    {
+      "id": 33506,
+      "name": "Data Table (bulk actions)",
+      "slug": "data-table-bulk-actions",
+      "author": "uvain",
+      "date": "2026-10-20",
+      "folder": "components/2026-10-20_data-table-bulk-actions",
+      "categories": [
+        "tables"
+      ],
+      "url": "https://21st.dev/@uvain/components/data-table-bulk-actions"
     }
   ]
 }
