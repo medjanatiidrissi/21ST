@@ -258,6 +258,30 @@
         "tables"
       ],
       "url": "https://21st.dev/@uvain/components/data-table-bulk-actions"
+    },
+    {
+      "id": 29830,
+      "name": "Radar Chart",
+      "slug": "radar-chart",
+      "author": "heygaia",
+      "date": "2026-10-21",
+      "folder": "components/2026-10-21_radar-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@heygaia/components/radar-chart"
+    },
+    {
+      "id": 40086,
+      "name": "KPI Tile",
+      "slug": "kpi-tile",
+      "author": "konsstepnov",
+      "date": "2026-10-21",
+      "folder": "components/2026-10-21_kpi-tile",
+      "categories": [
+        "kpi"
+      ],
+      "url": "https://21st.dev/@konsstepnov/components/kpi-tile"
     }
   ]
 }

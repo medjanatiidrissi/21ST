@@ -32,3 +32,5 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-19 | Range Calendar With Presets | Navigation | @sean0205 | [range-calendar-presets](components/2026-10-19_range-calendar-presets) |
 | 2026-10-19 | App Dashboard Layout | Navigation · KPI · Graphiques | @shadcnstore | [app-dashboard-layout](components/2026-10-19_app-dashboard-layout) |
 | 2026-10-20 | Data Table (bulk actions) | Tableaux | @uvain | [data-table-bulk-actions](components/2026-10-20_data-table-bulk-actions) |
+| 2026-10-21 | Radar Chart | Graphiques | @heygaia | [radar-chart](components/2026-10-21_radar-chart) |
+| 2026-10-21 | KPI Tile | KPI | @konsstepnov | [kpi-tile](components/2026-10-21_kpi-tile) |
