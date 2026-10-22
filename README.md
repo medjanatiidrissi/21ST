@@ -5,32 +5,41 @@ Chaque jour, 2 composants sont récupérés automatiquement sur [21st.dev](https
 - **KPIs de téléphonie / centre d'appels** : QS, abandons, occupation, productivité
 - **Rentabilité financière et chiffre d'affaires**
 
+Les jours pairs, ce sont 2 **dashboards complets** ; les jours impairs, 2 **composants individuels** (navigation, KPI animés, graphiques, widgets temps réel). Tout est choisi **animé et coloré** (ambiances : colorée, néon, glassmorphism). Chaque jour s'ajoute aussi 1 template de dashboard gratuit (lien).
+
 Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. La procédure suivie chaque jour est décrite dans [ROUTINE.md](ROUTINE.md). L'index qui sert à éviter les doublons est [index.json](index.json).
 
 ## Catalogue
 
-| Date | Composant | Catégories | Auteur | Dossier |
-|---|---|---|---|---|
-| 2026-10-07 | Charts & KPI Cards | KPI · Graphiques | @uvain | [revenue-charts-kpi](components/2026-10-07_revenue-charts-kpi) |
-| 2026-10-07 | Progress Metric Card | KPI · Graphiques | @makviesainte | [progress-metric-card](components/2026-10-07_progress-metric-card) |
-| 2026-10-08 | Data Table | Tableaux | @wensity | [data-table](components/2026-10-08_data-table) |
-| 2026-10-09 | Date Range Picker | Navigation | @kuratlielia | [date-range-picker](components/2026-10-09_date-range-picker) |
-| 2026-10-09 | Radial Chart | Graphiques | @arihantcodes_1f7b8c4d | [radial-chart](components/2026-10-09_radial-chart) |
-| 2026-10-10 | Sidebar | Navigation | @wensity | [sidebar](components/2026-10-10_sidebar) |
-| 2026-10-11 | Filterable Invoices Table | Tableaux | @olewandowski1 | [filterable-invoices-table](components/2026-10-11_filterable-invoices-table) |
-| 2026-10-11 | Gauge | KPI · Graphiques | @designali-in | [gauge](components/2026-10-11_gauge) |
-| 2026-10-12 | Revenue Bars Chart | Graphiques | @olewandowski1 | [revenue-bars-chart](components/2026-10-12_revenue-bars-chart) |
-| 2026-10-13 | Sparkline | KPI · Graphiques | @appica-dev | [sparkline](components/2026-10-13_sparkline) |
-| 2026-10-13 | Funnel Chart | Graphiques | @bklitai | [funnel-chart](components/2026-10-13_funnel-chart) |
-| 2026-10-14 | Complex Data Table | Tableaux | @felipemenezes098 | [complex-data-table](components/2026-10-14_complex-data-table) |
-| 2026-10-15 | Insight Cards | KPI | @arihantcodes_1f7b8c4d | [insight-cards](components/2026-10-15_insight-cards) |
-| 2026-10-15 | Filter Toolbar | Navigation | @kuratlielia | [filter-toolbar](components/2026-10-15_filter-toolbar) |
-| 2026-10-16 | Earnings Donut Chart | Graphiques · KPI | @shadcnspace | [earnings-donut-chart](components/2026-10-16_earnings-donut-chart) |
-| 2026-10-17 | Area Chart | Graphiques | @arihantcodes_1f7b8c4d | [area-chart](components/2026-10-17_area-chart) |
-| 2026-10-17 | Calendar Heatmap | Graphiques | @arihantcodes_1f7b8c4d | [calendar-heatmap](components/2026-10-17_calendar-heatmap) |
-| 2026-10-18 | Streaming Data Rows | Tableaux | @rmahammad | [streaming-data-rows](components/2026-10-18_streaming-data-rows) |
-| 2026-10-19 | Range Calendar With Presets | Navigation | @sean0205 | [range-calendar-presets](components/2026-10-19_range-calendar-presets) |
-| 2026-10-19 | App Dashboard Layout | Navigation · KPI · Graphiques | @shadcnstore | [app-dashboard-layout](components/2026-10-19_app-dashboard-layout) |
-| 2026-10-20 | Data Table (bulk actions) | Tableaux | @uvain | [data-table-bulk-actions](components/2026-10-20_data-table-bulk-actions) |
-| 2026-10-21 | Radar Chart | Graphiques | @heygaia | [radar-chart](components/2026-10-21_radar-chart) |
-| 2026-10-21 | KPI Tile | KPI | @konsstepnov | [kpi-tile](components/2026-10-21_kpi-tile) |
+| Date | Composant | Catégories | Style | Auteur | Dossier |
+|---|---|---|---|---|---|
+| 2026-10-07 | Charts & KPI Cards | KPI · Graphiques | sobre | @uvain | [revenue-charts-kpi](components/2026-10-07_revenue-charts-kpi) |
+| 2026-10-07 | Progress Metric Card | KPI · Graphiques | sobre | @makviesainte | [progress-metric-card](components/2026-10-07_progress-metric-card) |
+| 2026-10-08 | Data Table | Tableaux | sobre | @wensity | [data-table](components/2026-10-08_data-table) |
+| 2026-10-09 | Date Range Picker | Navigation | sobre | @kuratlielia | [date-range-picker](components/2026-10-09_date-range-picker) |
+| 2026-10-09 | Radial Chart | Graphiques | sobre | @arihantcodes_1f7b8c4d | [radial-chart](components/2026-10-09_radial-chart) |
+| 2026-10-10 | Sidebar | Navigation | sobre | @wensity | [sidebar](components/2026-10-10_sidebar) |
+| 2026-10-11 | Filterable Invoices Table | Tableaux | sobre | @olewandowski1 | [filterable-invoices-table](components/2026-10-11_filterable-invoices-table) |
+| 2026-10-11 | Gauge | KPI · Graphiques | sobre | @designali-in | [gauge](components/2026-10-11_gauge) |
+| 2026-10-12 | Revenue Bars Chart | Graphiques | sobre | @olewandowski1 | [revenue-bars-chart](components/2026-10-12_revenue-bars-chart) |
+| 2026-10-13 | Sparkline | KPI · Graphiques | sobre | @appica-dev | [sparkline](components/2026-10-13_sparkline) |
+| 2026-10-13 | Funnel Chart | Graphiques | sobre | @bklitai | [funnel-chart](components/2026-10-13_funnel-chart) |
+| 2026-10-14 | Complex Data Table | Tableaux | sobre | @felipemenezes098 | [complex-data-table](components/2026-10-14_complex-data-table) |
+| 2026-10-15 | Insight Cards | KPI | sobre | @arihantcodes_1f7b8c4d | [insight-cards](components/2026-10-15_insight-cards) |
+| 2026-10-15 | Filter Toolbar | Navigation | sobre | @kuratlielia | [filter-toolbar](components/2026-10-15_filter-toolbar) |
+| 2026-10-16 | Earnings Donut Chart | Graphiques · KPI | sobre | @shadcnspace | [earnings-donut-chart](components/2026-10-16_earnings-donut-chart) |
+| 2026-10-17 | Area Chart | Graphiques | sobre | @arihantcodes_1f7b8c4d | [area-chart](components/2026-10-17_area-chart) |
+| 2026-10-17 | Calendar Heatmap | Graphiques | sobre | @arihantcodes_1f7b8c4d | [calendar-heatmap](components/2026-10-17_calendar-heatmap) |
+| 2026-10-18 | Streaming Data Rows | Tableaux | sobre | @rmahammad | [streaming-data-rows](components/2026-10-18_streaming-data-rows) |
+| 2026-10-19 | Range Calendar With Presets | Navigation | sobre | @sean0205 | [range-calendar-presets](components/2026-10-19_range-calendar-presets) |
+| 2026-10-19 | App Dashboard Layout | Navigation · KPI · Graphiques | sobre | @shadcnstore | [app-dashboard-layout](components/2026-10-19_app-dashboard-layout) |
+| 2026-10-20 | Data Table (bulk actions) | Tableaux | sobre | @uvain | [data-table-bulk-actions](components/2026-10-20_data-table-bulk-actions) |
+| 2026-10-21 | Radar Chart | Graphiques | sobre | @heygaia | [radar-chart](components/2026-10-21_radar-chart) |
+| 2026-10-21 | KPI Tile | KPI | sobre | @konsstepnov | [kpi-tile](components/2026-10-21_kpi-tile) |
+
+> Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
+
+## Templates gratuits
+
+| Date | Template | Auteur | Lien |
+|---|---|---|---|
