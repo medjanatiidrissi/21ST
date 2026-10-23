@@ -43,3 +43,13 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 
 | Date | Template | Auteur | Lien |
 |---|---|---|---|
+| 2026-10-23 | AdminCN - Shadcn Admin Dashboard Template | @clevision | [admincn-shadcn-admin-dashboard-template](https://21st.dev/community/templates/admincn-shadcn-admin-dashboard-template) |
+| 2026-10-23 | Material Dashboard Shadcn | @creativetimofficial | [material-dashboard-shadcn](https://21st.dev/community/templates/material-dashboard-shadcn) |
+| 2026-10-23 | Next Shadcn Admin Dashboard | @arhamkhnz | [next-shadcn-admin-dashboard](https://21st.dev/community/templates/next-shadcn-admin-dashboard) |
+| 2026-10-23 | Shadcn Dashboard and Landing | @shadcnstore | [shadcn-dashboard-landing](https://21st.dev/community/templates/shadcn-dashboard-landing) |
+| 2026-10-23 | MaterialPro React Admin Free | @wrappixel | [materialpro-react-admin-free](https://21st.dev/community/templates/materialpro-react-admin-free) |
+| 2026-10-23 | Lytic | @tailgrids | [tailgrids-lytic](https://21st.dev/community/templates/tailgrids-lytic) |
+| 2026-10-23 | Mosaic Lite | @cruip | [cruip-mosaic-lite-react](https://21st.dev/community/templates/cruip-mosaic-lite-react) |
+| 2026-10-23 | Gradient Able Reactjs Free Admin Template | @codedthemes | [gradient-able-reactjs-free-admin-template](https://21st.dev/community/templates/gradient-able-reactjs-free-admin-template) |
+| 2026-10-23 | Black Dashboard React | @creativetimofficial | [black-dashboard-react](https://21st.dev/community/templates/black-dashboard-react) |
+| 2026-10-23 | Bookkeeper - React Accounting Template | @flatlogic | [bookkeeper-react-accounting-template](https://21st.dev/community/templates/bookkeeper-react-accounting-template) |

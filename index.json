@@ -328,5 +328,96 @@
       "style": "sobre"
     }
   ],
-  "templates": []
+  "templates": [
+    {
+      "id": 1043,
+      "name": "AdminCN - Shadcn Admin Dashboard Template",
+      "author": "clevision",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/admincn-shadcn-admin-dashboard-template",
+      "previewUrl": "https://cdn.21st.dev/user_3HXZ8yZwEeyMnsdcuMHzruPMNoj/templates/admincn-shadcn-admin-dashboard-template/preview-1791215399258.png",
+      "description": "Base shadcn moderne et responsive pour assembler rapidement des pages de KPIs de centre d'appels et de suivi du CA."
+    },
+    {
+      "id": 908,
+      "name": "Material Dashboard Shadcn",
+      "author": "creativetimofficial",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/material-dashboard-shadcn",
+      "previewUrl": "https://cdn.21st.dev/user_vendor_creativetimofficial/templates/material-dashboard-shadcn/preview-1789156505596.png",
+      "description": "Cartes analytiques, graphiques, tableaux et notifications prêts à l'emploi, idéaux pour un tableau de bord QS/abandons ou marge."
+    },
+    {
+      "id": 775,
+      "name": "Next Shadcn Admin Dashboard",
+      "author": "arhamkhnz",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/next-shadcn-admin-dashboard",
+      "previewUrl": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/templates/next-shadcn-admin-dashboard/preview-frame.jpg",
+      "description": "Plusieurs layouts de dashboard, tableaux de données et thèmes, utiles pour décliner des vues téléphonie et financières."
+    },
+    {
+      "id": 776,
+      "name": "Shadcn Dashboard and Landing",
+      "author": "shadcnstore",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/shadcn-dashboard-landing",
+      "previewUrl": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/templates/shadcn-dashboard-landing/preview-frame.jpg",
+      "description": "Dashboard admin shadcn en versions Next.js et Vite, pratique pour intégrer des widgets de volumes d'appels et de CA."
+    },
+    {
+      "id": 884,
+      "name": "MaterialPro React Admin Free",
+      "author": "wrappixel",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/materialpro-react-admin-free",
+      "previewUrl": "https://cdn.21st.dev/user_vendor_wrappixel/templates/materialpro-react-admin-free/preview-1789156163834.png",
+      "description": "Graphiques ApexCharts, tableaux et formulaires en MUI pour suivre productivité des agents et rentabilité."
+    },
+    {
+      "id": 237,
+      "name": "Lytic",
+      "author": "tailgrids",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/tailgrids-lytic",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/tailgrids-lytic/preview.jpg",
+      "description": "Template analytique centré sur graphiques et cartes de métriques, très adapté aux KPIs de qualité de service et de CA."
+    },
+    {
+      "id": 220,
+      "name": "Mosaic Lite",
+      "author": "cruip",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/cruip-mosaic-lite-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/cruip-mosaic-lite-react/preview.jpg",
+      "description": "Dashboard React/Tailwind avec graphiques et tableaux pour des vues analytiques de performance commerciale et d'activité."
+    },
+    {
+      "id": 537,
+      "name": "Gradient Able Reactjs Free Admin Template",
+      "author": "codedthemes",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/gradient-able-reactjs-free-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/gradient-able-reactjs-free-admin-template/preview.jpg",
+      "description": "Interface en dégradés colorés avec graphiques, parfaite pour des dashboards visuellement riches de CA et de marge."
+    },
+    {
+      "id": 413,
+      "name": "Black Dashboard React",
+      "author": "creativetimofficial",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/black-dashboard-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/black-dashboard-react/preview.jpg",
+      "description": "Thème sombre orienté data-visualisation, adapté à un wallboard de supervision temps réel du centre d'appels."
+    },
+    {
+      "id": 479,
+      "name": "Bookkeeper - React Accounting Template",
+      "author": "flatlogic",
+      "date": "2026-10-23",
+      "url": "https://21st.dev/community/templates/bookkeeper-react-accounting-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/bookkeeper-react-accounting-template/preview.jpg",
+      "description": "Application de comptabilité avec grand livre et tableaux de bord analytiques, utile pour la rentabilité et le suivi des factures clients."
+    }
+  ]
 }
