@@ -36,6 +36,8 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-20 | Data Table (bulk actions) | Tableaux | sobre | @uvain | [data-table-bulk-actions](components/2026-10-20_data-table-bulk-actions) |
 | 2026-10-21 | Radar Chart | Graphiques | sobre | @heygaia | [radar-chart](components/2026-10-21_radar-chart) |
 | 2026-10-21 | KPI Tile | KPI | sobre | @konsstepnov | [kpi-tile](components/2026-10-21_kpi-tile) |
+| 2026-10-24 | Web3Bento | Dashboard · KPI · Graphiques · Live | neon | @romanvasnev | [web3-bento](components/2026-10-24_web3-bento) |
+| 2026-10-24 | Analytics Bento | Dashboard · KPI · Graphiques | colore | @romanvasnev | [analytics-bento](components/2026-10-24_analytics-bento) |
 
 > Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
 
@@ -53,3 +55,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-23 | Gradient Able Reactjs Free Admin Template | @codedthemes | [gradient-able-reactjs-free-admin-template](https://21st.dev/community/templates/gradient-able-reactjs-free-admin-template) |
 | 2026-10-23 | Black Dashboard React | @creativetimofficial | [black-dashboard-react](https://21st.dev/community/templates/black-dashboard-react) |
 | 2026-10-23 | Bookkeeper - React Accounting Template | @flatlogic | [bookkeeper-react-accounting-template](https://21st.dev/community/templates/bookkeeper-react-accounting-template) |
+| 2026-10-24 | Dashboard 2 | @efferd | [dashboard-2](https://21st.dev/community/templates/dashboard-2) |

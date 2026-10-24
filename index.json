@@ -326,6 +326,41 @@
       "url": "https://21st.dev/@konsstepnov/components/kpi-tile",
       "type": "kpi-card",
       "style": "sobre"
+    },
+    {
+      "id": 40327,
+      "name": "Web3Bento",
+      "slug": "web3-bento",
+      "author": "romanvasnev",
+      "date": "2026-10-24",
+      "folder": "components/2026-10-24_web3-bento",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "live"
+      ],
+      "url": "https://21st.dev/@romanvasnev/components/web3-bento",
+      "videoUrl": "https://cdn.21st.dev/user_3K39GYcPPfHdBsR0GrmoW5VHh9S/web3-bento/default/video.1792599004378.mp4",
+      "type": "dashboard",
+      "style": "neon"
+    },
+    {
+      "id": 40334,
+      "name": "Analytics Bento",
+      "slug": "analytics-bento",
+      "author": "romanvasnev",
+      "date": "2026-10-24",
+      "folder": "components/2026-10-24_analytics-bento",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts"
+      ],
+      "url": "https://21st.dev/@romanvasnev/components/analytics-bento",
+      "videoUrl": "https://cdn.21st.dev/user_3K39GYcPPfHdBsR0GrmoW5VHh9S/analytics-bento/default/video.1792614146942.mp4",
+      "type": "dashboard",
+      "style": "colore"
     }
   ],
   "templates": [
@@ -418,6 +453,15 @@
       "url": "https://21st.dev/community/templates/bookkeeper-react-accounting-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/bookkeeper-react-accounting-template/preview.jpg",
       "description": "Application de comptabilité avec grand livre et tableaux de bord analytiques, utile pour la rentabilité et le suivi des factures clients."
+    },
+    {
+      "id": 1235,
+      "name": "Dashboard 2",
+      "author": "efferd",
+      "date": "2026-10-24",
+      "url": "https://21st.dev/community/templates/dashboard-2",
+      "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-2/preview-1792773356832.png",
+      "description": "Grille dense de KPIs (CA net, ventes par canal, factures, santé de la facturation) : une base directe pour un tableau de bord CA / rentabilité."
     }
   ]
 }
