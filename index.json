@@ -361,6 +361,21 @@
       "videoUrl": "https://cdn.21st.dev/user_3K39GYcPPfHdBsR0GrmoW5VHh9S/analytics-bento/default/video.1792614146942.mp4",
       "type": "dashboard",
       "style": "colore"
+    },
+    {
+      "id": 5841,
+      "name": "LumaBar",
+      "slug": "lumabar",
+      "author": "ruixen.ui",
+      "date": "2026-10-25",
+      "folder": "components/2026-10-25_lumabar",
+      "categories": [
+        "navigation"
+      ],
+      "type": "navbar",
+      "style": "glass",
+      "url": "https://21st.dev/@ruixen.ui/components/futuristic-nav",
+      "videoUrl": "https://cdn.21st.dev/ruixen.ui/futuristic-nav/default/video.1755844532675.mp4"
     }
   ],
   "templates": [
@@ -462,6 +477,15 @@
       "url": "https://21st.dev/community/templates/dashboard-2",
       "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-2/preview-1792773356832.png",
       "description": "Grille dense de KPIs (CA net, ventes par canal, factures, santé de la facturation) : une base directe pour un tableau de bord CA / rentabilité."
+    },
+    {
+      "id": 270,
+      "name": "TailAdmin",
+      "author": "tailadmin",
+      "date": "2026-10-25",
+      "url": "https://21st.dev/community/templates/tailadmin-html",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/tailadmin-html/preview.jpg",
+      "description": "Template Tailwind gratuit avec graphiques, tableaux et pages prêtes à l'emploi : une base rapide pour des vues de KPIs téléphonie ou de suivi du CA."
     }
   ]
 }
