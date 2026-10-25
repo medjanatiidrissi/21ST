@@ -40,6 +40,25 @@ Tout ce qui est retenu doit respecter les **4 règles** suivantes :
 
 Pour chercher, on ajoute des mots de style aux requêtes : « animated », « gradient », « glow », « neon », « glassmorphism », « colorful », « motion ».
 
+## 2 bis. Référence « Vitrea » (uniquement les jours d'ambiance `glass`)
+
+Cette section **s'ajoute** aux §1, §2 et §3 sans en remplacer aucune règle. Elle ne s'applique **que** lorsque l'ambiance retenue au §2 est `glass`. Les jours `colore` ou `neon`, on l'ignore complètement, pour garder la variété de la bibliothèque.
+
+Référence visuelle : dashboard « Vitrea » (publication d'apps iOS), dark glassmorphism.
+
+- **Look** : fond noir / anthracite avec de grandes formes courbes et des bulles de verre flottantes (effet 3D, reflets) ; cartes en verre dépoli (fond translucide, flou d'arrière-plan, fine bordure claire, grands arrondis).
+- **Navigation** : logo en pastille à gauche, barre d'onglets en pilule centrée avec onglet actif surligné, icônes notifications avec badge + avatar à droite, rail d'icônes vertical à gauche avec bouton « + » mis en avant.
+- **En-tête** : grand titre de page + 3 KPIs avec icônes rondes ; chips de filtre avec icône colorée et compteur, chip sélectionnée en couleur.
+- **Widgets** : graphique en aires à deux séries (pleine + pointillés) avec grosse valeur et variation en vert ; donut segmenté à bouts arrondis avec total au centre et légende en tableau (valeur + %) ; section cohortes avec export CSV.
+- **Animations** : bulles flottantes, apparition des cartes en cascade, compteurs qui défilent, graphiques qui se dessinent, cartes qui se soulèvent au survol, onglet actif qui glisse.
+
+Application selon le programme du jour (§1) :
+
+- **Jour pair + `glass`** : parmi les candidats, classer en tête les dashboards complets les plus proches de Vitrea. Requêtes utiles : « glassmorphism dashboard », « glass analytics dashboard », « dark glass dashboard ».
+- **Jour impair + `glass`** : garder le rang de rotation du jour (§1) et l'interpréter dans l'esprit Vitrea. Exemples : rang 2 → « glass pill navbar », rang 3 → « animated pill tabs », rang 5 → « glass area chart » ou « segmented donut chart ».
+- La règle « Coloré » du §2 reste obligatoire : un glass gris sans accent de couleur est refusé.
+- Le README du composant ajoute une ligne « Proximité Vitrea » (forte / moyenne / faible) avec une phrase d'explication.
+
 ## 3. Anti-redondance
 
 - Écarter tout `id` déjà présent dans `index.json`.
