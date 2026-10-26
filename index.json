@@ -376,6 +376,22 @@
       "style": "glass",
       "url": "https://21st.dev/@ruixen.ui/components/futuristic-nav",
       "videoUrl": "https://cdn.21st.dev/ruixen.ui/futuristic-nav/default/video.1755844532675.mp4"
+    },
+    {
+      "id": 9758,
+      "name": "Bento Dashboard",
+      "slug": "bento-dashboard",
+      "author": "daiwiikharihar",
+      "date": "2026-10-26",
+      "folder": "components/2026-10-26_bento-dashboard",
+      "categories": [
+        "dashboard",
+        "charts"
+      ],
+      "url": "https://21st.dev/@daiwiikharihar/components/bento-dashboard",
+      "videoUrl": "https://cdn.21st.dev/user_332oxzW8MyPod4IDIdKq9rbPYuk/bento-dashboard/default/video.1787862617024.mp4",
+      "type": "bento-dashboard",
+      "style": "colore"
     }
   ],
   "templates": [
@@ -486,6 +502,15 @@
       "url": "https://21st.dev/community/templates/tailadmin-html",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/tailadmin-html/preview.jpg",
       "description": "Template Tailwind gratuit avec graphiques, tableaux et pages prêtes à l'emploi : une base rapide pour des vues de KPIs téléphonie ou de suivi du CA."
+    },
+    {
+      "id": 1204,
+      "name": "dashboard 5",
+      "author": "efferd",
+      "date": "2026-10-26",
+      "url": "https://21st.dev/community/templates/dashboard-5",
+      "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-5/preview-1792624680565.png",
+      "description": "Dashboard analytique avec graphique de visiteurs, utilisateurs en direct, top pages et sources : une base pour un suivi temps réel des volumes d'appels ou du CA."
     }
   ]
 }

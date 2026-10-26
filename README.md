@@ -38,6 +38,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-21 | KPI Tile | KPI | sobre | @konsstepnov | [kpi-tile](components/2026-10-21_kpi-tile) |
 | 2026-10-24 | Web3Bento | Dashboard · KPI · Graphiques · Live | neon | @romanvasnev | [web3-bento](components/2026-10-24_web3-bento) |
 | 2026-10-24 | Analytics Bento | Dashboard · KPI · Graphiques | colore | @romanvasnev | [analytics-bento](components/2026-10-24_analytics-bento) |
+| 2026-10-26 | Bento Dashboard | Dashboard · Graphiques | colore | @daiwiikharihar | [bento-dashboard](components/2026-10-26_bento-dashboard) |
 | 2026-10-25 | LumaBar | Navigation | glass | @ruixen.ui | [lumabar](components/2026-10-25_lumabar) |
 
 > Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
@@ -58,3 +59,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-23 | Bookkeeper - React Accounting Template | @flatlogic | [bookkeeper-react-accounting-template](https://21st.dev/community/templates/bookkeeper-react-accounting-template) |
 | 2026-10-24 | Dashboard 2 | @efferd | [dashboard-2](https://21st.dev/community/templates/dashboard-2) |
 | 2026-10-25 | TailAdmin | @tailadmin | [tailadmin-html](https://21st.dev/community/templates/tailadmin-html) |
+| 2026-10-26 | dashboard 5 | @efferd | [dashboard-5](https://21st.dev/community/templates/dashboard-5) |
