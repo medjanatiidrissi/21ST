@@ -392,6 +392,21 @@
       "videoUrl": "https://cdn.21st.dev/user_332oxzW8MyPod4IDIdKq9rbPYuk/bento-dashboard/default/video.1787862617024.mp4",
       "type": "bento-dashboard",
       "style": "colore"
+    },
+    {
+      "id": 7878,
+      "name": "Pill Morph Tabs",
+      "slug": "pill-morph-tabs",
+      "author": "ruixen.ui",
+      "date": "2026-10-27",
+      "folder": "components/2026-10-27_pill-morph-tabs",
+      "categories": [
+        "navigation"
+      ],
+      "type": "tabs",
+      "style": "glass",
+      "url": "https://21st.dev/@ruixen.ui/components/pill-morph-tabs",
+      "videoUrl": "https://cdn.21st.dev/ruixen.ui/pill-morph-tabs/default/video.1758452335441.mp4"
     }
   ],
   "templates": [
@@ -511,6 +526,15 @@
       "url": "https://21st.dev/community/templates/dashboard-5",
       "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-5/preview-1792624680565.png",
       "description": "Dashboard analytique avec graphique de visiteurs, utilisateurs en direct, top pages et sources : une base pour un suivi temps réel des volumes d'appels ou du CA."
+    },
+    {
+      "id": 472,
+      "name": "Light Blue React",
+      "author": "flatlogic",
+      "date": "2026-10-27",
+      "url": "https://21st.dev/community/templates/light-blue-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/light-blue-react/preview.jpg",
+      "description": "Template d'admin dashboard React au design semi-transparent (effet verre), avec de nombreux composants prêts à l'emploi pour des tableaux de bord de KPIs ou de CA."
     }
   ]
 }
