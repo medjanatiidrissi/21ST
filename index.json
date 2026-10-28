@@ -535,6 +535,15 @@
       "url": "https://21st.dev/community/templates/light-blue-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/light-blue-react/preview.jpg",
       "description": "Template d'admin dashboard React au design semi-transparent (effet verre), avec de nombreux composants prêts à l'emploi pour des tableaux de bord de KPIs ou de CA."
+    },
+    {
+      "id": 536,
+      "name": "Berry Free MUI React Admin Template",
+      "author": "codedthemes",
+      "date": "2026-10-28",
+      "url": "https://21st.dev/community/templates/berry-free-mui-react-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/berry-free-mui-react-admin-template/preview.jpg",
+      "description": "Template d'admin dashboard React (Material-UI) moderne et coloré, avec cartes de statistiques et graphiques, utile comme base pour des tableaux de bord de KPIs téléphonie ou de CA."
     }
   ]
 }

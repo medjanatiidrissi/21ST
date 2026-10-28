@@ -62,3 +62,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-25 | TailAdmin | @tailadmin | [tailadmin-html](https://21st.dev/community/templates/tailadmin-html) |
 | 2026-10-26 | dashboard 5 | @efferd | [dashboard-5](https://21st.dev/community/templates/dashboard-5) |
 | 2026-10-27 | Light Blue React | @flatlogic | [light-blue-react](https://21st.dev/community/templates/light-blue-react) |
+| 2026-10-28 | Berry Free MUI React Admin Template | @codedthemes | [berry-free-mui-react-admin-template](https://21st.dev/community/templates/berry-free-mui-react-admin-template) |
