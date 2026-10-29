@@ -407,6 +407,22 @@
       "style": "glass",
       "url": "https://21st.dev/@ruixen.ui/components/pill-morph-tabs",
       "videoUrl": "https://cdn.21st.dev/ruixen.ui/pill-morph-tabs/default/video.1758452335441.mp4"
+    },
+    {
+      "id": 18032,
+      "name": "Shine Border Stats Card",
+      "slug": "shine-border-stats-card",
+      "author": "shadcnspace",
+      "date": "2026-10-29",
+      "folder": "components/2026-10-29_shine-border-stats-card",
+      "categories": [
+        "kpi",
+        "charts"
+      ],
+      "type": "shine-border-card",
+      "style": "neon",
+      "url": "https://21st.dev/@shadcnspace/components/shine-border-04",
+      "videoUrl": "https://cdn.21st.dev/shadcnspace/shine-border-04/default/video.1784402601573-8aa63fe9-dcfb-4aa8-9e0e-f6e1410f65a1.mp4"
     }
   ],
   "templates": [
@@ -544,6 +560,15 @@
       "url": "https://21st.dev/community/templates/berry-free-mui-react-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/berry-free-mui-react-admin-template/preview.jpg",
       "description": "Template d'admin dashboard React (Material-UI) moderne et coloré, avec cartes de statistiques et graphiques, utile comme base pour des tableaux de bord de KPIs téléphonie ou de CA."
+    },
+    {
+      "id": 1296,
+      "name": "Dashboard 3",
+      "author": "efferd",
+      "date": "2026-10-29",
+      "url": "https://21st.dev/community/templates/dashboard-3",
+      "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-3/preview-1793137572057.png",
+      "description": "Dashboard de support client avec graphiques de conversations, scores CSAT et équipe de garde : une base directe pour un dashboard de centre d'appels (satisfaction, volumes, agents)."
     }
   ]
 }
