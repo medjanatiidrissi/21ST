@@ -569,6 +569,15 @@
       "url": "https://21st.dev/community/templates/dashboard-3",
       "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-3/preview-1793137572057.png",
       "description": "Dashboard de support client avec graphiques de conversations, scores CSAT et équipe de garde : une base directe pour un dashboard de centre d'appels (satisfaction, volumes, agents)."
+    },
+    {
+      "id": 653,
+      "name": "Modernize Free Tailwind Next.js Admin Dashboard",
+      "author": "adminmart",
+      "date": "2026-10-30",
+      "url": "https://21st.dev/community/templates/modernize-free-tailwind-next-js-admin-dashboard",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/modernize-free-tailwind-next-js-admin-dashboard/preview.jpg",
+      "description": "Dashboard Next.js + Tailwind coloré avec cartes de revenus, graphiques et tableaux : une base prête pour un suivi du chiffre d'affaires et de la rentabilité."
     }
   ]
 }
