@@ -423,6 +423,36 @@
       "style": "neon",
       "url": "https://21st.dev/@shadcnspace/components/shine-border-04",
       "videoUrl": "https://cdn.21st.dev/shadcnspace/shine-border-04/default/video.1784402601573-8aa63fe9-dcfb-4aa8-9e0e-f6e1410f65a1.mp4"
+    },
+    {
+      "id": 30455,
+      "name": "Pipeline Sankey Chart",
+      "slug": "pipeline-sankey-chart",
+      "author": "LegionWebDev",
+      "date": "2026-11-03",
+      "folder": "components/2026-11-03_pipeline-sankey-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@LegionWebDev/components/pipeline-echarts-sankey-chart",
+      "type": "sankey",
+      "style": "colore",
+      "videoUrl": "https://cdn.21st.dev/LegionWebDev/pipeline-echarts-sankey-chart/default/video.1790192194451-1d08b6d1-f8a2-484f-8660-6a23c9755cbe.mp4"
+    },
+    {
+      "id": 4635,
+      "name": "Rainbow Line Chart",
+      "slug": "rainbow-line-chart",
+      "author": "LegionWebDev",
+      "date": "2026-11-03",
+      "folder": "components/2026-11-03_rainbow-line-chart",
+      "categories": [
+        "charts"
+      ],
+      "url": "https://21st.dev/@LegionWebDev/components/line-chart",
+      "type": "line-chart",
+      "style": "colore",
+      "videoUrl": "https://cdn.21st.dev/larsen66/line-chart/rainbow-line-chart/video.1753713042656.mp4"
     }
   ],
   "templates": [
@@ -578,6 +608,15 @@
       "url": "https://21st.dev/community/templates/modernize-free-tailwind-next-js-admin-dashboard",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/modernize-free-tailwind-next-js-admin-dashboard/preview.jpg",
       "description": "Dashboard Next.js + Tailwind coloré avec cartes de revenus, graphiques et tableaux : une base prête pour un suivi du chiffre d'affaires et de la rentabilité."
+    },
+    {
+      "id": 1269,
+      "name": "Dashboard 1",
+      "author": "efferd",
+      "date": "2026-11-03",
+      "url": "https://21st.dev/community/templates/dashboard-1",
+      "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-1/preview-1793141736137.png",
+      "description": "En-tête de bienvenue avec KPIs, courbe des ventes et factures récentes : une base directe pour un suivi du chiffre d'affaires."
     }
   ]
 }

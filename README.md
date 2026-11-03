@@ -42,6 +42,8 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-25 | LumaBar | Navigation | glass | @ruixen.ui | [lumabar](components/2026-10-25_lumabar) |
 | 2026-10-27 | Pill Morph Tabs | Navigation | glass | @ruixen.ui | [pill-morph-tabs](components/2026-10-27_pill-morph-tabs) |
 | 2026-10-29 | Shine Border Stats Card | KPI · Graphiques | neon | @shadcnspace | [shine-border-stats-card](components/2026-10-29_shine-border-stats-card) |
+| 2026-11-03 | Pipeline Sankey Chart | Graphiques | colore | @LegionWebDev | [pipeline-sankey-chart](components/2026-11-03_pipeline-sankey-chart) |
+| 2026-11-03 | Rainbow Line Chart | Graphiques | colore | @LegionWebDev | [rainbow-line-chart](components/2026-11-03_rainbow-line-chart) |
 
 > Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
 
@@ -66,3 +68,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-28 | Berry Free MUI React Admin Template | @codedthemes | [berry-free-mui-react-admin-template](https://21st.dev/community/templates/berry-free-mui-react-admin-template) |
 | 2026-10-29 | Dashboard 3 | @efferd | [dashboard-3](https://21st.dev/community/templates/dashboard-3) |
 | 2026-10-30 | Modernize Free Tailwind Next.js Admin Dashboard | @adminmart | [modernize-free-tailwind-next-js-admin-dashboard](https://21st.dev/community/templates/modernize-free-tailwind-next-js-admin-dashboard) |
+| 2026-11-03 | Dashboard 1 | @efferd | [dashboard-1](https://21st.dev/community/templates/dashboard-1) |
