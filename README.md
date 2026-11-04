@@ -69,3 +69,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-10-29 | Dashboard 3 | @efferd | [dashboard-3](https://21st.dev/community/templates/dashboard-3) |
 | 2026-10-30 | Modernize Free Tailwind Next.js Admin Dashboard | @adminmart | [modernize-free-tailwind-next-js-admin-dashboard](https://21st.dev/community/templates/modernize-free-tailwind-next-js-admin-dashboard) |
 | 2026-11-03 | Dashboard 1 | @efferd | [dashboard-1](https://21st.dev/community/templates/dashboard-1) |
+| 2026-11-04 | DashboardKit Free React Admin Template | @codedthemes | [dashboardkit-free-react-admin-template](https://21st.dev/community/templates/dashboardkit-free-react-admin-template) |

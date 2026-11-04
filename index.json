@@ -617,6 +617,15 @@
       "url": "https://21st.dev/community/templates/dashboard-1",
       "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-1/preview-1793141736137.png",
       "description": "En-tête de bienvenue avec KPIs, courbe des ventes et factures récentes : une base directe pour un suivi du chiffre d'affaires."
+    },
+    {
+      "id": 533,
+      "name": "DashboardKit Free React Admin Template",
+      "author": "codedthemes",
+      "date": "2026-11-04",
+      "url": "https://21st.dev/community/templates/dashboardkit-free-react-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/dashboardkit-free-react-admin-template/preview.jpg",
+      "description": "Starter React avec widgets analytiques et pages prêtes à l'emploi : base rapide pour un tableau de bord CA ou volumes d'appels."
     }
   ]
 }
