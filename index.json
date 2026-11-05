@@ -453,6 +453,21 @@
       "type": "line-chart",
       "style": "colore",
       "videoUrl": "https://cdn.21st.dev/larsen66/line-chart/rainbow-line-chart/video.1753713042656.mp4"
+    },
+    {
+      "id": 36949,
+      "name": "Live Notification Feed",
+      "slug": "live-notification-feed",
+      "author": "dhxwhy",
+      "date": "2026-11-05",
+      "folder": "components/2026-11-05_live-notification-feed",
+      "categories": [
+        "live"
+      ],
+      "url": "https://21st.dev/@dhxwhy/components/live-notification-feed",
+      "type": "live-feed",
+      "style": "colore",
+      "videoUrl": "https://cdn.21st.dev/user_35e5ygDqQuDYzujLgyG9331zPPO/live-notification-feed/default/video.1791559670206.mp4"
     }
   ],
   "templates": [
@@ -626,6 +641,15 @@
       "url": "https://21st.dev/community/templates/dashboardkit-free-react-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/dashboardkit-free-react-admin-template/preview.jpg",
       "description": "Starter React avec widgets analytiques et pages prêtes à l'emploi : base rapide pour un tableau de bord CA ou volumes d'appels."
+    },
+    {
+      "id": 652,
+      "name": "Matdash Free Tailwind React Dashboard",
+      "author": "adminmart",
+      "date": "2026-11-05",
+      "url": "https://21st.dev/community/templates/matdash-free-tailwind-react-dashboard",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/matdash-free-tailwind-react-dashboard/preview.jpg",
+      "description": "Dashboard React + Tailwind prêt à l'emploi : base rapide pour un tableau de bord de CA ou de KPIs d'appels."
     }
   ]
 }
