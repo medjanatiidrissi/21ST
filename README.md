@@ -72,3 +72,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-03 | Dashboard 1 | @efferd | [dashboard-1](https://21st.dev/community/templates/dashboard-1) |
 | 2026-11-04 | DashboardKit Free React Admin Template | @codedthemes | [dashboardkit-free-react-admin-template](https://21st.dev/community/templates/dashboardkit-free-react-admin-template) |
 | 2026-11-05 | Matdash Free Tailwind React Dashboard | @adminmart | [matdash-free-tailwind-react-dashboard](https://21st.dev/community/templates/matdash-free-tailwind-react-dashboard) |
+| 2026-11-06 | Dashboard 4 | @efferd | [dashboard-4](https://21st.dev/community/templates/dashboard-4) |
