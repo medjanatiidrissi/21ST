@@ -47,6 +47,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-05 | Live Notification Feed | Live | colore | @dhxwhy | [live-notification-feed](components/2026-11-05_live-notification-feed) |
 
 > Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
+| 2026-11-07 | Hover Gradient NavBar | Navigation | glass | @ruixen.ui | [hover-gradient-navbar](components/2026-11-07_hover-gradient-navbar) |
 
 ## Templates gratuits
 
@@ -73,3 +74,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-04 | DashboardKit Free React Admin Template | @codedthemes | [dashboardkit-free-react-admin-template](https://21st.dev/community/templates/dashboardkit-free-react-admin-template) |
 | 2026-11-05 | Matdash Free Tailwind React Dashboard | @adminmart | [matdash-free-tailwind-react-dashboard](https://21st.dev/community/templates/matdash-free-tailwind-react-dashboard) |
 | 2026-11-06 | Dashboard 4 | @efferd | [dashboard-4](https://21st.dev/community/templates/dashboard-4) |
+| 2026-11-07 | AI CRM dashboard | @larsen66 | [ai-crm-dashboard](https://21st.dev/community/templates/ai-crm-dashboard) |

@@ -468,6 +468,21 @@
       "type": "live-feed",
       "style": "colore",
       "videoUrl": "https://cdn.21st.dev/user_35e5ygDqQuDYzujLgyG9331zPPO/live-notification-feed/default/video.1791559670206.mp4"
+    },
+    {
+      "id": 5837,
+      "name": "Hover Gradient NavBar",
+      "slug": "hover-gradient-navbar",
+      "author": "ruixen.ui",
+      "date": "2026-11-07",
+      "folder": "components/2026-11-07_hover-gradient-navbar",
+      "categories": [
+        "navigation"
+      ],
+      "type": "dock",
+      "style": "glass",
+      "url": "https://21st.dev/@ruixen.ui/components/hover-gradient-nav-bar",
+      "videoUrl": "https://cdn.21st.dev/user_2y5Wd5l713ZIFYjX19aZXSyXd6b/hover-gradient-nav-bar/default/video.1785522521326.mp4"
     }
   ],
   "templates": [
@@ -659,6 +674,15 @@
       "url": "https://21st.dev/community/templates/dashboard-4",
       "previewUrl": "https://cdn.21st.dev/user_2tWTE0rCrloVAVylFPYfp10xU92/templates/dashboard-4/preview-1793895903657.png",
       "description": "Dashboard commerce avec courbes de revenus, taux de remboursement et classement par catégorie : modèle direct pour un suivi du CA et de la marge par activité."
+    },
+    {
+      "id": 1096,
+      "name": "AI CRM dashboard",
+      "author": "larsen66",
+      "date": "2026-11-07",
+      "url": "https://21st.dev/community/templates/ai-crm-dashboard",
+      "previewUrl": "https://cdn.21st.dev/user_vendor_httpslinus/templates/ai-crm-dashboard/preview-d6aaa586f007.png",
+      "description": "CRM complet avec pipeline de deals, tâches et chat IA : utile pour suivre le pipeline commercial et le CA potentiel d'un centre d'appels."
     }
   ]
 }
