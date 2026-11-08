@@ -683,6 +683,15 @@
       "url": "https://21st.dev/community/templates/ai-crm-dashboard",
       "previewUrl": "https://cdn.21st.dev/user_vendor_httpslinus/templates/ai-crm-dashboard/preview-d6aaa586f007.png",
       "description": "CRM complet avec pipeline de deals, tâches et chat IA : utile pour suivre le pipeline commercial et le CA potentiel d'un centre d'appels."
+    },
+    {
+      "id": 656,
+      "name": "CoreUI Free React Admin Template",
+      "author": "coreui",
+      "date": "2026-11-08",
+      "url": "https://21st.dev/community/templates/coreui-free-react-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/coreui-free-react-admin-template/preview.jpg",
+      "description": "Admin React 19 / Bootstrap 5 gratuit avec modes sombre/clair : base solide pour des vues KPIs téléphonie (QS, abandons) et suivi du CA."
     }
   ]
 }
