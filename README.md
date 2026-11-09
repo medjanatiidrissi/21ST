@@ -48,6 +48,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 
 > Les composants du 07 au 21/10 ont été récupérés avec l'ancienne procédure (style sobre, sans exigence d'animation).
 | 2026-11-07 | Hover Gradient NavBar | Navigation | glass | @ruixen.ui | [hover-gradient-navbar](components/2026-11-07_hover-gradient-navbar) |
+| 2026-11-09 | Glow Menu | Navigation | colore | @uniquesonu | [glow-menu](components/2026-11-09_glow-menu) |
 
 ## Templates gratuits
 
@@ -76,3 +77,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-06 | Dashboard 4 | @efferd | [dashboard-4](https://21st.dev/community/templates/dashboard-4) |
 | 2026-11-07 | AI CRM dashboard | @larsen66 | [ai-crm-dashboard](https://21st.dev/community/templates/ai-crm-dashboard) |
 | 2026-11-08 | CoreUI Free React Admin Template | @coreui | [coreui-free-react-admin-template](https://21st.dev/community/templates/coreui-free-react-admin-template) |
+| 2026-11-09 | Datta Able Free Next.js Tailwind Admin Template | @codedthemes | [datta-able-free-next-js-tailwind-admin-template](https://21st.dev/community/templates/datta-able-free-next-js-tailwind-admin-template) |
