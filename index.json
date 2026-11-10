@@ -498,6 +498,24 @@
       "videoUrl": "https://cdn.21st.dev/uniquesonu/glow-menu/default/video.1761931205867.mp4",
       "type": "menu-bar",
       "style": "colore"
+    },
+    {
+      "id": 40327,
+      "name": "Web3Bento",
+      "slug": "web3-bento",
+      "author": "romanvasnev",
+      "date": "2026-11-10",
+      "folder": "components/2026-11-10_web3-bento",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "live"
+      ],
+      "type": "dashboard",
+      "style": "neon",
+      "url": "https://21st.dev/@romanvasnev/components/web3-bento",
+      "videoUrl": "https://cdn.21st.dev/user_3K39GYcPPfHdBsR0GrmoW5VHh9S/web3-bento/default/video.1792599004378.mp4"
     }
   ],
   "templates": [
@@ -716,6 +734,15 @@
       "url": "https://21st.dev/community/templates/datta-able-free-next-js-tailwind-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/datta-able-free-next-js-tailwind-admin-template/preview.jpg",
       "description": "Admin Next.js + Tailwind gratuit avec mode clair/sombre : base prête pour des pages KPIs téléphonie et suivi du CA."
+    },
+    {
+      "id": 447,
+      "name": "Spike Free React Tailwind Admin Template",
+      "author": "wrappixel",
+      "date": "2026-11-10",
+      "url": "https://21st.dev/community/templates/spike-free-react-tailwind-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/spike-free-react-tailwind-admin-template/preview.jpg",
+      "description": "Admin React + Tailwind gratuit avec dashboards prêts à l'emploi : point de départ pour des pages KPIs téléphonie et suivi du CA."
     }
   ]
 }
