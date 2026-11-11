@@ -516,6 +516,36 @@
       "style": "neon",
       "url": "https://21st.dev/@romanvasnev/components/web3-bento",
       "videoUrl": "https://cdn.21st.dev/user_3K39GYcPPfHdBsR0GrmoW5VHh9S/web3-bento/default/video.1792599004378.mp4"
+    },
+    {
+      "id": 2208,
+      "name": "Gradient Menu",
+      "slug": "gradient-menu",
+      "author": "minhxthanh",
+      "date": "2026-11-11",
+      "folder": "components/2026-11-11_gradient-menu",
+      "categories": [
+        "navigation"
+      ],
+      "type": "icon-menu",
+      "style": "colore",
+      "url": "https://21st.dev/@minhxthanh/components/gradient-menu",
+      "videoUrl": "https://cdn.21st.dev/user_2uZPYwRKdEOMrOL0qhU6KNaMNK0/gradient-menu/default/video.1786737502855.mp4"
+    },
+    {
+      "id": 43059,
+      "name": "Liquid Glass Navbar",
+      "slug": "liquid-glass-navbar",
+      "author": "gughigug",
+      "date": "2026-11-11",
+      "folder": "components/2026-11-11_liquid-glass-navbar",
+      "categories": [
+        "navigation"
+      ],
+      "type": "navbar",
+      "style": "glass",
+      "url": "https://21st.dev/@gughigug/components/liquid-glass-navbar",
+      "videoUrl": "https://cdn.21st.dev/gughigug/liquid-glass-navbar/default/video.1793014857612-a7b9b9b6-7886-45f4-8b2c-9978d8a5b5fa.mp4"
     }
   ],
   "templates": [
@@ -743,6 +773,15 @@
       "url": "https://21st.dev/community/templates/spike-free-react-tailwind-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/spike-free-react-tailwind-admin-template/preview.jpg",
       "description": "Admin React + Tailwind gratuit avec dashboards prêts à l'emploi : point de départ pour des pages KPIs téléphonie et suivi du CA."
+    },
+    {
+      "id": 412,
+      "name": "Argon Dashboard React",
+      "author": "creativetimofficial",
+      "date": "2026-11-11",
+      "url": "https://21st.dev/community/templates/argon-dashboard-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/argon-dashboard-react/preview.jpg",
+      "description": "Dashboard React/Bootstrap gratuit aux cartes à dégradés colorés et graphiques : bonne base pour un écran KPIs téléphonie (QS, abandons) et un suivi du CA."
     }
   ]
 }
