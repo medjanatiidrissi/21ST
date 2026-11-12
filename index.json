@@ -546,6 +546,24 @@
       "style": "glass",
       "url": "https://21st.dev/@gughigug/components/liquid-glass-navbar",
       "videoUrl": "https://cdn.21st.dev/gughigug/liquid-glass-navbar/default/video.1793014857612-a7b9b9b6-7886-45f4-8b2c-9978d8a5b5fa.mp4"
+    },
+    {
+      "id": 44682,
+      "name": "Adjustable Glass Dashboard",
+      "slug": "adjustable-glass-dashboard",
+      "author": "automate_flows",
+      "date": "2026-11-12",
+      "folder": "components/2026-11-12_adjustable-glass-dashboard",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "tables"
+      ],
+      "type": "glass-dashboard",
+      "style": "glass",
+      "url": "https://21st.dev/@automate_flows/components/adjustable-glass-dashboard",
+      "videoUrl": "https://cdn.21st.dev/troyjlorents-gh/adjustable-glass-dashboard/default/video.1793945722449-10a4985d-fea7-4d84-89a3-13fe3849845d.mp4"
     }
   ],
   "templates": [
@@ -782,6 +800,15 @@
       "url": "https://21st.dev/community/templates/argon-dashboard-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/argon-dashboard-react/preview.jpg",
       "description": "Dashboard React/Bootstrap gratuit aux cartes à dégradés colorés et graphiques : bonne base pour un écran KPIs téléphonie (QS, abandons) et un suivi du CA."
+    },
+    {
+      "id": 538,
+      "name": "Materially Free Reactjs Admin Template",
+      "author": "codedthemes",
+      "date": "2026-11-12",
+      "url": "https://21st.dev/community/templates/materially-free-reactjs-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/materially-free-reactjs-admin-template/preview.jpg",
+      "description": "Dashboard React Material Design gratuit avec widgets analytiques : base rapide pour un écran de suivi du CA et des KPIs d'un centre d'appels (volumes, QS)."
     }
   ]
 }
