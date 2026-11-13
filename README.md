@@ -53,6 +53,8 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-11 | Gradient Menu | Navigation | colore | @minhxthanh | [gradient-menu](components/2026-11-11_gradient-menu) |
 | 2026-11-11 | Liquid Glass Navbar | Navigation | glass | @gughigug | [liquid-glass-navbar](components/2026-11-11_liquid-glass-navbar) |
 | 2026-11-12 | Adjustable Glass Dashboard | Dashboard · KPI · Graphiques · Tableaux | glass | @automate_flows | [adjustable-glass-dashboard](components/2026-11-12_adjustable-glass-dashboard) |
+| 2026-11-13 | Sidebar (dégradé bleu → violet) | Navigation | colore | @uniquesonu | [colorful-sidebar](components/2026-11-13_colorful-sidebar) |
+| 2026-11-13 | Halo Notification | Live · Navigation | neon | @cult-ui | [halo-notification](components/2026-11-13_halo-notification) |
 
 ## Templates gratuits
 
@@ -85,3 +87,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-10 | Spike Free React Tailwind Admin Template | @wrappixel | [spike-free-react-tailwind-admin-template](https://21st.dev/community/templates/spike-free-react-tailwind-admin-template) |
 | 2026-11-11 | Argon Dashboard React | @creativetimofficial | [argon-dashboard-react](https://21st.dev/community/templates/argon-dashboard-react) |
 | 2026-11-12 | Materially Free Reactjs Admin Template | @codedthemes | [materially-free-reactjs-admin-template](https://21st.dev/community/templates/materially-free-reactjs-admin-template) |
+| 2026-11-13 | Mantis Free MUI React Admin Template | @codedthemes | [mantis-free-mui-react-admin-template](https://21st.dev/community/templates/mantis-free-mui-react-admin-template) |

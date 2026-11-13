@@ -564,6 +564,37 @@
       "style": "glass",
       "url": "https://21st.dev/@automate_flows/components/adjustable-glass-dashboard",
       "videoUrl": "https://cdn.21st.dev/troyjlorents-gh/adjustable-glass-dashboard/default/video.1793945722449-10a4985d-fea7-4d84-89a3-13fe3849845d.mp4"
+    },
+    {
+      "id": 2737,
+      "name": "Sidebar (dégradé bleu → violet)",
+      "slug": "colorful-sidebar",
+      "author": "uniquesonu",
+      "date": "2026-11-13",
+      "folder": "components/2026-11-13_colorful-sidebar",
+      "categories": [
+        "navigation"
+      ],
+      "type": "sidebar",
+      "style": "colore",
+      "url": "https://21st.dev/@uniquesonu/components/sidebar",
+      "videoUrl": "https://cdn.21st.dev/uniquesonu/sidebar/default/video.1785194012970-da6feec3-bae3-4bab-ae78-5a8d61a40c11.mp4"
+    },
+    {
+      "id": 34891,
+      "name": "Halo Notification",
+      "slug": "halo-notification",
+      "author": "cult-ui",
+      "date": "2026-11-13",
+      "folder": "components/2026-11-13_halo-notification",
+      "categories": [
+        "live",
+        "navigation"
+      ],
+      "type": "notification",
+      "style": "neon",
+      "url": "https://21st.dev/@cult-ui/components/halo-notification",
+      "videoUrl": "https://cdn.21st.dev/cult-ui/halo-notification/default/video.1790875906070-08de8bac-4b3d-4f4a-8c9f-dba0fe475725.mp4"
     }
   ],
   "templates": [
@@ -809,6 +840,15 @@
       "url": "https://21st.dev/community/templates/materially-free-reactjs-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/materially-free-reactjs-admin-template/preview.jpg",
       "description": "Dashboard React Material Design gratuit avec widgets analytiques : base rapide pour un écran de suivi du CA et des KPIs d'un centre d'appels (volumes, QS)."
+    },
+    {
+      "id": 535,
+      "name": "Mantis Free MUI React Admin Template",
+      "author": "codedthemes",
+      "date": "2026-11-13",
+      "url": "https://21st.dev/community/templates/mantis-free-mui-react-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/mantis-free-mui-react-admin-template/preview.jpg",
+      "description": "Dashboard React (Material-UI) gratuit au design épuré : base pour un écran de pilotage du CA et des KPIs téléphonie (volumes, QS, abandons)."
     }
   ]
 }
