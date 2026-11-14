@@ -595,6 +595,24 @@
       "style": "neon",
       "url": "https://21st.dev/@cult-ui/components/halo-notification",
       "videoUrl": "https://cdn.21st.dev/cult-ui/halo-notification/default/video.1790875906070-08de8bac-4b3d-4f4a-8c9f-dba0fe475725.mp4"
+    },
+    {
+      "id": 46319,
+      "name": "Underwater Dashboard",
+      "slug": "underwater-dashboard",
+      "author": "neebarp",
+      "date": "2026-11-14",
+      "folder": "components/2026-11-14_underwater-dashboard",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "live"
+      ],
+      "type": "live-dashboard",
+      "style": "neon",
+      "url": "https://21st.dev/@neebarp/components/underwater-dashboard",
+      "videoUrl": "https://cdn.21st.dev/user_3J85Tz9o20j9Pzd2PIMzRqGlGBl/underwater-dashboard/default/video.1794605513155.mp4"
     }
   ],
   "templates": [
@@ -849,6 +867,15 @@
       "url": "https://21st.dev/community/templates/mantis-free-mui-react-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/mantis-free-mui-react-admin-template/preview.jpg",
       "description": "Dashboard React (Material-UI) gratuit au design épuré : base pour un écran de pilotage du CA et des KPIs téléphonie (volumes, QS, abandons)."
+    },
+    {
+      "id": 627,
+      "name": "Modernize Free React MUI Dashboard",
+      "author": "adminmart",
+      "date": "2026-11-14",
+      "url": "https://21st.dev/community/templates/modernize-free-react-mui-dashboard",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/modernize-free-react-mui-dashboard/preview.jpg",
+      "description": "Dashboard React + MUI gratuit au layout professionnel et facile à personnaliser : base rapide pour un écran de suivi du CA et des KPIs d'un centre d'appels (volumes, QS, abandons)."
     }
   ]
 }
