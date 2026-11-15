@@ -613,6 +613,37 @@
       "style": "neon",
       "url": "https://21st.dev/@neebarp/components/underwater-dashboard",
       "videoUrl": "https://cdn.21st.dev/user_3J85Tz9o20j9Pzd2PIMzRqGlGBl/underwater-dashboard/default/video.1794605513155.mp4"
+    },
+    {
+      "id": 7877,
+      "name": "Sliding Tabs",
+      "slug": "sliding-tabs",
+      "author": "ruixen.ui",
+      "date": "2026-11-15",
+      "folder": "components/2026-11-15_sliding-tabs",
+      "categories": [
+        "navigation"
+      ],
+      "type": "tabs",
+      "style": "neon",
+      "url": "https://21st.dev/@ruixen.ui/components/sliding-tabs",
+      "videoUrl": "https://cdn.21st.dev/user_2y5Wd5l713ZIFYjX19aZXSyXd6b/sliding-tabs/default/video.1787845239766.mp4"
+    },
+    {
+      "id": 44670,
+      "name": "Peak Chart",
+      "slug": "peak-chart",
+      "author": "louisstudios",
+      "date": "2026-11-15",
+      "folder": "components/2026-11-15_peak-chart",
+      "categories": [
+        "kpi",
+        "charts"
+      ],
+      "type": "glow-stat-chart",
+      "style": "neon",
+      "url": "https://21st.dev/@louisstudios/components/peak-chart",
+      "videoUrl": "https://cdn.21st.dev/user_33BVOicUp8BXVinjTnIXzbdQeeR/peak-chart/default/video.1794521533505.mp4"
     }
   ],
   "templates": [
@@ -876,6 +907,15 @@
       "url": "https://21st.dev/community/templates/modernize-free-react-mui-dashboard",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/modernize-free-react-mui-dashboard/preview.jpg",
       "description": "Dashboard React + MUI gratuit au layout professionnel et facile à personnaliser : base rapide pour un écran de suivi du CA et des KPIs d'un centre d'appels (volumes, QS, abandons)."
+    },
+    {
+      "id": 296,
+      "name": "Material Dashboard 2 React",
+      "author": "creativetimofficial",
+      "date": "2026-11-15",
+      "url": "https://21st.dev/community/templates/creative-tim-material-dashboard-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/creative-tim-material-dashboard-react/preview.jpg",
+      "description": "Dashboard React + MUI gratuit au Material Design, avec cartes de statistiques colorées et graphiques : base prête pour suivre le CA, la marge et les KPIs d'un centre d'appels (volumes, QS, abandons)."
     }
   ]
 }
