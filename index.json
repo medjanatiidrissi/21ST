@@ -916,6 +916,15 @@
       "url": "https://21st.dev/community/templates/creative-tim-material-dashboard-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/creative-tim-material-dashboard-react/preview.jpg",
       "description": "Dashboard React + MUI gratuit au Material Design, avec cartes de statistiques colorées et graphiques : base prête pour suivre le CA, la marge et les KPIs d'un centre d'appels (volumes, QS, abandons)."
+    },
+    {
+      "id": 468,
+      "name": "Sing App React",
+      "author": "flatlogic",
+      "date": "2026-11-16",
+      "url": "https://21st.dev/community/templates/sing-app-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/sing-app-react/preview.jpg",
+      "description": "Dashboard d'administration React moderne avec de nombreuses pages prêtes (statistiques, graphiques, tableaux) : bonne base pour un pilotage du CA et des marges par client ou un suivi des KPIs d'un centre d'appels (volumes, QS, taux d'abandon)."
     }
   ]
 }

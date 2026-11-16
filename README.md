@@ -93,3 +93,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-13 | Mantis Free MUI React Admin Template | @codedthemes | [mantis-free-mui-react-admin-template](https://21st.dev/community/templates/mantis-free-mui-react-admin-template) |
 | 2026-11-14 | Modernize Free React MUI Dashboard | @adminmart | [modernize-free-react-mui-dashboard](https://21st.dev/community/templates/modernize-free-react-mui-dashboard) |
 | 2026-11-15 | Material Dashboard 2 React | @creativetimofficial | [creative-tim-material-dashboard-react](https://21st.dev/community/templates/creative-tim-material-dashboard-react) |
+| 2026-11-16 | Sing App React | @flatlogic | [sing-app-react](https://21st.dev/community/templates/sing-app-react) |
