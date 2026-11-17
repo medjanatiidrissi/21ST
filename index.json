@@ -644,6 +644,21 @@
       "style": "neon",
       "url": "https://21st.dev/@louisstudios/components/peak-chart",
       "videoUrl": "https://cdn.21st.dev/user_33BVOicUp8BXVinjTnIXzbdQeeR/peak-chart/default/video.1794521533505.mp4"
+    },
+    {
+      "id": 32922,
+      "name": "Aurora Flow Chart",
+      "slug": "chart-area-aurora",
+      "author": "nikolas-sapa",
+      "date": "2026-11-17",
+      "folder": "components/2026-11-17_chart-area-aurora",
+      "categories": [
+        "charts"
+      ],
+      "type": "area-chart",
+      "style": "colore",
+      "url": "https://21st.dev/@nikolas-sapa/components/chart-area-aurora",
+      "videoUrl": "https://cdn.21st.dev/nikolas-sapa/chart-area-aurora/default/video.1790475185816-aef63da5-63e3-4732-949f-f856a9803cb8.mp4"
     }
   ],
   "templates": [
@@ -925,6 +940,15 @@
       "url": "https://21st.dev/community/templates/sing-app-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/sing-app-react/preview.jpg",
       "description": "Dashboard d'administration React moderne avec de nombreuses pages prêtes (statistiques, graphiques, tableaux) : bonne base pour un pilotage du CA et des marges par client ou un suivi des KPIs d'un centre d'appels (volumes, QS, taux d'abandon)."
+    },
+    {
+      "id": 211,
+      "name": "Next.js Shadcn Dashboard Starter",
+      "author": "kiranism",
+      "date": "2026-11-17",
+      "url": "https://21st.dev/community/templates/next-shadcn-dashboard-starter",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/next-shadcn-dashboard-starter/preview.jpg",
+      "description": "Starter open source Next.js + shadcn/ui avec graphiques, tableaux de données et formulaires, organisé par fonctionnalités : base moderne pour un dashboard de pilotage du CA par client ou un suivi des KPIs téléphonie (volumes, QS, abandons)."
     }
   ]
 }

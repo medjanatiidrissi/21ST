@@ -58,6 +58,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-14 | Underwater Dashboard | Dashboard · KPI · Graphiques · Live | neon | @neebarp | [underwater-dashboard](components/2026-11-14_underwater-dashboard) |
 | 2026-11-15 | Sliding Tabs | Navigation | neon | @ruixen.ui | [sliding-tabs](components/2026-11-15_sliding-tabs) |
 | 2026-11-15 | Peak Chart | KPI · Graphiques | neon | @louisstudios | [peak-chart](components/2026-11-15_peak-chart) |
+| 2026-11-17 | Aurora Flow Chart | Graphiques | colore | @nikolas-sapa | [chart-area-aurora](components/2026-11-17_chart-area-aurora) |
 
 ## Templates gratuits
 
@@ -94,3 +95,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-14 | Modernize Free React MUI Dashboard | @adminmart | [modernize-free-react-mui-dashboard](https://21st.dev/community/templates/modernize-free-react-mui-dashboard) |
 | 2026-11-15 | Material Dashboard 2 React | @creativetimofficial | [creative-tim-material-dashboard-react](https://21st.dev/community/templates/creative-tim-material-dashboard-react) |
 | 2026-11-16 | Sing App React | @flatlogic | [sing-app-react](https://21st.dev/community/templates/sing-app-react) |
+| 2026-11-17 | Next.js Shadcn Dashboard Starter | @kiranism | [next-shadcn-dashboard-starter](https://21st.dev/community/templates/next-shadcn-dashboard-starter) |
