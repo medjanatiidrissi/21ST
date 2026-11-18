@@ -949,6 +949,30 @@
       "url": "https://21st.dev/community/templates/next-shadcn-dashboard-starter",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/next-shadcn-dashboard-starter/preview.jpg",
       "description": "Starter open source Next.js + shadcn/ui avec graphiques, tableaux de données et formulaires, organisé par fonctionnalités : base moderne pour un dashboard de pilotage du CA par client ou un suivi des KPIs téléphonie (volumes, QS, abandons)."
+    },
+    {
+      "id": 467,
+      "name": "React Material Admin Full",
+      "author": "flatlogic",
+      "date": "2026-11-18",
+      "url": "https://21st.dev/community/templates/react-material-admin-full",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/react-material-admin-full/preview.jpg",
+      "description": "Admin React + Material-UI complet (des centaines de composants et pages prêtes, ex-premium devenu gratuit) : base riche pour assembler un cockpit de centre d'appels (volumes, QS, abandons par file) et un suivi du CA et des marges par client."
+    }
+  ],
+  "rejected": [
+    {
+      "id": 39828,
+      "name": "Tweenly Chart Radial",
+      "date": "2026-11-17",
+      "reason": "Palette par défaut monochrome (règle « Coloré »)."
+    },
+    {
+      "id": 43212,
+      "name": "Dashboard Shell",
+      "author": "isaiahbjork",
+      "date": "2026-11-16, 2026-11-18",
+      "reason": "Code neutre (tons gris, un seul accent via tokens CSS --bjork-*) : ne respecte pas la règle « Coloré ». Ne plus récupérer."
     }
   ]
 }

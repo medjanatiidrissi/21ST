@@ -96,3 +96,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-15 | Material Dashboard 2 React | @creativetimofficial | [creative-tim-material-dashboard-react](https://21st.dev/community/templates/creative-tim-material-dashboard-react) |
 | 2026-11-16 | Sing App React | @flatlogic | [sing-app-react](https://21st.dev/community/templates/sing-app-react) |
 | 2026-11-17 | Next.js Shadcn Dashboard Starter | @kiranism | [next-shadcn-dashboard-starter](https://21st.dev/community/templates/next-shadcn-dashboard-starter) |
+| 2026-11-18 | React Material Admin Full | @flatlogic | [react-material-admin-full](https://21st.dev/community/templates/react-material-admin-full) |
