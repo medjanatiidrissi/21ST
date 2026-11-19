@@ -659,6 +659,36 @@
       "style": "colore",
       "url": "https://21st.dev/@nikolas-sapa/components/chart-area-aurora",
       "videoUrl": "https://cdn.21st.dev/nikolas-sapa/chart-area-aurora/default/video.1790475185816-aef63da5-63e3-4732-949f-f856a9803cb8.mp4"
+    },
+    {
+      "id": 29017,
+      "name": "Bump Chart",
+      "slug": "bump-chart",
+      "author": "starc007",
+      "date": "2026-11-19",
+      "folder": "components/2026-11-19_bump-chart",
+      "categories": [
+        "charts"
+      ],
+      "type": "bump-chart",
+      "style": "colore",
+      "url": "https://21st.dev/@starc007/components/bump-chart",
+      "videoUrl": "https://cdn.21st.dev/starc007/bump-chart/default/video.1790031486503-3662b459-367d-4cd8-ae54-44f85fe96e26.mp4"
+    },
+    {
+      "id": 44856,
+      "name": "Avatar Status Ring",
+      "slug": "avatar-status-ring",
+      "author": "dhxwhy",
+      "date": "2026-11-19",
+      "folder": "components/2026-11-19_avatar-status-ring",
+      "categories": [
+        "live"
+      ],
+      "type": "presence-ring",
+      "style": "colore",
+      "url": "https://21st.dev/@dhxwhy/components/avatar-status-ring",
+      "videoUrl": "https://cdn.21st.dev/dhxwhy/avatar-status-ring/default/video.1794235278500.mp4"
     }
   ],
   "templates": [
@@ -958,6 +988,15 @@
       "url": "https://21st.dev/community/templates/react-material-admin-full",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/react-material-admin-full/preview.jpg",
       "description": "Admin React + Material-UI complet (des centaines de composants et pages prêtes, ex-premium devenu gratuit) : base riche pour assembler un cockpit de centre d'appels (volumes, QS, abandons par file) et un suivi du CA et des marges par client."
+    },
+    {
+      "id": 1402,
+      "name": "M.A.V.E.N. Dashboard · Agentic OS · Agent Orchestration Template",
+      "author": "vovalopuh13",
+      "date": "2026-11-19",
+      "url": "https://21st.dev/community/templates/m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template",
+      "previewUrl": "https://cdn.21st.dev/user_3M13BYwKrRjRaH8xv9vkJwwJUgj/templates/m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template/preview-1794837613796.png",
+      "description": "Dashboard de supervision d'une flotte d'agents (activité, classement des meilleurs agents avec latence et taux de réussite, tâches récentes avec statuts) : base directe pour un écran superviseur de centre d'appels (productivité, DMT, statut des agents)."
     }
   ],
   "rejected": [
