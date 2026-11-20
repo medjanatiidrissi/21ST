@@ -689,6 +689,24 @@
       "style": "colore",
       "url": "https://21st.dev/@dhxwhy/components/avatar-status-ring",
       "videoUrl": "https://cdn.21st.dev/dhxwhy/avatar-status-ring/default/video.1794235278500.mp4"
+    },
+    {
+      "id": 46684,
+      "name": "Glassy Dashboard",
+      "slug": "glassy-dashboard",
+      "author": "automateflows",
+      "date": "2026-11-20",
+      "folder": "components/2026-11-20_glassy-dashboard",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "tables"
+      ],
+      "type": "glass-dashboard",
+      "style": "glass",
+      "url": "https://21st.dev/@automateflows/components/glassy-dashboard",
+      "videoUrl": "https://cdn.21st.dev/automate_flows/glassy-dashboard/default/video.1794964273676-f45099c6-ee8b-4646-a9ef-6f119a3abe75.mp4"
     }
   ],
   "templates": [
@@ -997,6 +1015,15 @@
       "url": "https://21st.dev/community/templates/m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template",
       "previewUrl": "https://cdn.21st.dev/user_3M13BYwKrRjRaH8xv9vkJwwJUgj/templates/m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template/preview-1794837613796.png",
       "description": "Dashboard de supervision d'une flotte d'agents (activité, classement des meilleurs agents avec latence et taux de réussite, tâches récentes avec statuts) : base directe pour un écran superviseur de centre d'appels (productivité, DMT, statut des agents)."
+    },
+    {
+      "id": 580,
+      "name": "Materio MUI NextJS Admin - Free",
+      "author": "themeselection",
+      "date": "2026-11-20",
+      "url": "https://21st.dev/community/templates/materio-mui-nextjs-admin-free",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/materio-mui-nextjs-admin-free/preview.jpg",
+      "description": "Admin Next.js + Material UI gratuit avec cartes KPI colorées et graphiques ApexCharts : bonne base pour un tableau de bord CA / marge par client ou un suivi QS et volumes d'appels par file."
     }
   ],
   "rejected": [
