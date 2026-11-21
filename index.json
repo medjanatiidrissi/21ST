@@ -707,6 +707,21 @@
       "style": "glass",
       "url": "https://21st.dev/@automateflows/components/glassy-dashboard",
       "videoUrl": "https://cdn.21st.dev/automate_flows/glassy-dashboard/default/video.1794964273676-f45099c6-ee8b-4646-a9ef-6f119a3abe75.mp4"
+    },
+    {
+      "id": 46721,
+      "name": "3D Frosted Glass Dock",
+      "slug": "3d-frosted-glass-dock",
+      "author": "ghufrnainun",
+      "date": "2026-11-21",
+      "folder": "components/2026-11-21_3d-frosted-glass-dock",
+      "categories": [
+        "navigation"
+      ],
+      "type": "dock",
+      "style": "glass",
+      "url": "https://21st.dev/@ghufrnainun/components/3d-frosted-glass-dock",
+      "videoUrl": "https://cdn.21st.dev/user_3HRmzT39o45UJYRJMpJ0rlURqb7/3d-frosted-glass-dock/default/video.1795176192605.mp4"
     }
   ],
   "templates": [
@@ -1024,6 +1039,15 @@
       "url": "https://21st.dev/community/templates/materio-mui-nextjs-admin-free",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/materio-mui-nextjs-admin-free/preview.jpg",
       "description": "Admin Next.js + Material UI gratuit avec cartes KPI colorées et graphiques ApexCharts : bonne base pour un tableau de bord CA / marge par client ou un suivi QS et volumes d'appels par file."
+    },
+    {
+      "id": 411,
+      "name": "Soft UI Dashboard React",
+      "author": "creativetimofficial",
+      "date": "2026-11-21",
+      "url": "https://21st.dev/community/templates/soft-ui-dashboard-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/soft-ui-dashboard-react/preview.jpg",
+      "description": "Admin React + MUI aux cartes et icônes en dégradés colorés, plus de 70 éléments : une bonne base visuelle pour un cockpit CA / marge et des KPIs téléphonie (QS, abandons, occupation)."
     }
   ],
   "rejected": [
@@ -1039,6 +1063,13 @@
       "author": "isaiahbjork",
       "date": "2026-11-16, 2026-11-18",
       "reason": "Code neutre (tons gris, un seul accent via tokens CSS --bjork-*) : ne respecte pas la règle « Coloré ». Ne plus récupérer."
+    },
+    {
+      "id": 44858,
+      "name": "Rail Panel Sidebar",
+      "author": "dhxwhy",
+      "date": "2026-11-21",
+      "reason": "Monochrome : uniquement les tokens shadcn par défaut (bg-card, bg-muted, bg-primary), sans verre ni accent coloré (règle « Coloré »). Ne plus récupérer."
     }
   ]
 }

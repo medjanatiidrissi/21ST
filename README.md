@@ -62,6 +62,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-19 | Bump Chart | Graphiques | colore | @starc007 | [bump-chart](components/2026-11-19_bump-chart) |
 | 2026-11-19 | Avatar Status Ring | Live | colore | @dhxwhy | [avatar-status-ring](components/2026-11-19_avatar-status-ring) |
 | 2026-11-20 | Glassy Dashboard | Dashboard · KPI · Graphiques · Tableaux | glass | @automateflows | [glassy-dashboard](components/2026-11-20_glassy-dashboard) |
+| 2026-11-21 | 3D Frosted Glass Dock | Navigation | glass | @ghufrnainun | [3d-frosted-glass-dock](components/2026-11-21_3d-frosted-glass-dock) |
 
 ## Templates gratuits
 
@@ -102,3 +103,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-18 | React Material Admin Full | @flatlogic | [react-material-admin-full](https://21st.dev/community/templates/react-material-admin-full) |
 | 2026-11-19 | M.A.V.E.N. Dashboard · Agentic OS · Agent Orchestration Template | @vovalopuh13 | [m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template](https://21st.dev/community/templates/m-a-v-e-n-dashboard-agentic-os-agent-orchestration-template) |
 | 2026-11-20 | Materio MUI NextJS Admin - Free | @themeselection | [materio-mui-nextjs-admin-free](https://21st.dev/community/templates/materio-mui-nextjs-admin-free) |
+| 2026-11-21 | Soft UI Dashboard React | @creativetimofficial | [soft-ui-dashboard-react](https://21st.dev/community/templates/soft-ui-dashboard-react) |
