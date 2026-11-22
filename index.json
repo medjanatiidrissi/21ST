@@ -722,6 +722,23 @@
       "style": "glass",
       "url": "https://21st.dev/@ghufrnainun/components/3d-frosted-glass-dock",
       "videoUrl": "https://cdn.21st.dev/user_3HRmzT39o45UJYRJMpJ0rlURqb7/3d-frosted-glass-dock/default/video.1795176192605.mp4"
+    },
+    {
+      "id": 10904,
+      "name": "Glare Cards",
+      "slug": "glare-cards",
+      "author": "daiwiikharihar",
+      "date": "2026-11-22",
+      "folder": "components/2026-11-22_glare-cards",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts"
+      ],
+      "type": "glare-card-grid",
+      "style": "neon",
+      "url": "https://21st.dev/@daiwiikharihar/components/glare-cards",
+      "videoUrl": "https://cdn.21st.dev/user_332oxzW8MyPod4IDIdKq9rbPYuk/glare-cards/default/video.1787320632358.mp4"
     }
   ],
   "templates": [
@@ -1048,6 +1065,15 @@
       "url": "https://21st.dev/community/templates/soft-ui-dashboard-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/soft-ui-dashboard-react/preview.jpg",
       "description": "Admin React + MUI aux cartes et icônes en dégradés colorés, plus de 70 éléments : une bonne base visuelle pour un cockpit CA / marge et des KPIs téléphonie (QS, abandons, occupation)."
+    },
+    {
+      "id": 236,
+      "name": "DashSpace",
+      "author": "tailgrids",
+      "date": "2026-11-22",
+      "url": "https://21st.dev/community/templates/tailgrids-dashspace",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/tailgrids-dashspace/preview.jpg",
+      "description": "Admin React + Tailwind (TailGrids) avec graphiques, tableaux et pages de réglages : une base de panneau d'administration pour suivre CA et marge par client, ainsi que les volumes d'appels et la QS par file."
     }
   ],
   "rejected": [
