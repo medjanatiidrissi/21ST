@@ -739,6 +739,22 @@
       "style": "neon",
       "url": "https://21st.dev/@daiwiikharihar/components/glare-cards",
       "videoUrl": "https://cdn.21st.dev/user_332oxzW8MyPod4IDIdKq9rbPYuk/glare-cards/default/video.1787320632358.mp4"
+    },
+    {
+      "id": 39828,
+      "name": "Tweenly Chart Radial",
+      "slug": "tweenly-chart-radial",
+      "author": "mirukullacode",
+      "date": "2026-11-23",
+      "folder": "components/2026-11-23_tweenly-chart-radial",
+      "categories": [
+        "charts",
+        "kpi"
+      ],
+      "type": "donut-chart",
+      "style": "colore",
+      "url": "https://21st.dev/@mirukullacode/components/tweenly-chart-radial",
+      "videoUrl": "https://cdn.21st.dev/user_registry_mirukullacode_1790945798742/tweenly-chart-radial/default/video.1792499202514.mp4"
     }
   ],
   "templates": [
@@ -1074,6 +1090,15 @@
       "url": "https://21st.dev/community/templates/tailgrids-dashspace",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/tailgrids-dashspace/preview.jpg",
       "description": "Admin React + Tailwind (TailGrids) avec graphiques, tableaux et pages de réglages : une base de panneau d'administration pour suivre CA et marge par client, ainsi que les volumes d'appels et la QS par file."
+    },
+    {
+      "id": 330,
+      "name": "Material Tailwind Dashboard React",
+      "author": "creativetimofficial",
+      "date": "2026-11-23",
+      "url": "https://21st.dev/community/templates/material-tailwind-dashboard-react",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/material-tailwind-dashboard-react/preview.jpg",
+      "description": "Dashboard React + Tailwind aux cartes statistiques en dégradés colorés et graphiques, base rapide pour un suivi des volumes d'appels, de la QS et du chiffre d'affaires."
     }
   ],
   "rejected": [
