@@ -65,6 +65,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-21 | 3D Frosted Glass Dock | Navigation | glass | @ghufrnainun | [3d-frosted-glass-dock](components/2026-11-21_3d-frosted-glass-dock) |
 | 2026-11-22 | Glare Cards | Dashboard · KPI · Graphiques | neon | @daiwiikharihar | [glare-cards](components/2026-11-22_glare-cards) |
 | 2026-11-23 | Tweenly Chart Radial | Graphiques · KPI | colore | @mirukullacode | [tweenly-chart-radial](components/2026-11-23_tweenly-chart-radial) |
+| 2026-11-24 | GeoSales Order Dashboard | Dashboard · Tableaux · Navigation | glass | @wrapcoders | [geosales-order-dashboard](components/2026-11-24_geosales-order-dashboard) |
 
 ## Templates gratuits
 
@@ -108,3 +109,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-21 | Soft UI Dashboard React | @creativetimofficial | [soft-ui-dashboard-react](https://21st.dev/community/templates/soft-ui-dashboard-react) |
 | 2026-11-22 | DashSpace | @tailgrids | [tailgrids-dashspace](https://21st.dev/community/templates/tailgrids-dashspace) |
 | 2026-11-23 | Material Tailwind Dashboard React | @creativetimofficial | [material-tailwind-dashboard-react](https://21st.dev/community/templates/material-tailwind-dashboard-react) |
+| 2026-11-24 | Flexy Free Next.js Admin Template (Flexy Lite) | @wrappixel | [flexy-free-next-js-admin-template-flexy-lite](https://21st.dev/community/templates/flexy-free-next-js-admin-template-flexy-lite) |

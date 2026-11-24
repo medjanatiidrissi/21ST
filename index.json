@@ -755,6 +755,23 @@
       "style": "colore",
       "url": "https://21st.dev/@mirukullacode/components/tweenly-chart-radial",
       "videoUrl": "https://cdn.21st.dev/user_registry_mirukullacode_1790945798742/tweenly-chart-radial/default/video.1792499202514.mp4"
+    },
+    {
+      "id": 47033,
+      "name": "GeoSales Order Dashboard",
+      "slug": "geosales-order-dashboard",
+      "author": "wrapcoders",
+      "date": "2026-11-24",
+      "folder": "components/2026-11-24_geosales-order-dashboard",
+      "categories": [
+        "dashboard",
+        "tables",
+        "navigation"
+      ],
+      "type": "orders-dashboard",
+      "style": "glass",
+      "url": "https://21st.dev/@wrapcoders/components/geosales-order-dashboard",
+      "videoUrl": "https://cdn.21st.dev/user_3Jr3Pok902qWg5RW7NgQa9OdjOg/geosales-order-dashboard/default/video.1795444495253.mp4"
     }
   ],
   "templates": [
@@ -1099,6 +1116,15 @@
       "url": "https://21st.dev/community/templates/material-tailwind-dashboard-react",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/material-tailwind-dashboard-react/preview.jpg",
       "description": "Dashboard React + Tailwind aux cartes statistiques en dégradés colorés et graphiques, base rapide pour un suivi des volumes d'appels, de la QS et du chiffre d'affaires."
+    },
+    {
+      "id": 452,
+      "name": "Flexy Free Next.js Admin Template (Flexy Lite)",
+      "author": "wrappixel",
+      "date": "2026-11-24",
+      "url": "https://21st.dev/community/templates/flexy-free-next-js-admin-template-flexy-lite",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/flexy-free-next-js-admin-template-flexy-lite/preview.jpg",
+      "description": "Dashboard Next.js + Material UI en TypeScript, gratuit et utilisable commercialement, base propre pour un suivi des volumes d'appels, de la QS et du chiffre d'affaires par client."
     }
   ],
   "rejected": [
