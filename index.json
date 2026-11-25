@@ -772,6 +772,21 @@
       "style": "glass",
       "url": "https://21st.dev/@wrapcoders/components/geosales-order-dashboard",
       "videoUrl": "https://cdn.21st.dev/user_3Jr3Pok902qWg5RW7NgQa9OdjOg/geosales-order-dashboard/default/video.1795444495253.mp4"
+    },
+    {
+      "id": 38726,
+      "name": "Sunburst Chart",
+      "slug": "sunburst-chart",
+      "author": "klyv-ui",
+      "date": "2026-11-25",
+      "folder": "components/2026-11-25_sunburst-chart",
+      "categories": [
+        "charts"
+      ],
+      "type": "sunburst",
+      "style": "colore",
+      "url": "https://21st.dev/@klyv-ui/components/sunburst-chart",
+      "videoUrl": "https://cdn.21st.dev/user_registry_klyv-ui_1791308669867/sunburst-chart/default/video.1792153557075.mp4"
     }
   ],
   "templates": [
@@ -1125,6 +1140,15 @@
       "url": "https://21st.dev/community/templates/flexy-free-next-js-admin-template-flexy-lite",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/flexy-free-next-js-admin-template-flexy-lite/preview.jpg",
       "description": "Dashboard Next.js + Material UI en TypeScript, gratuit et utilisable commercialement, base propre pour un suivi des volumes d'appels, de la QS et du chiffre d'affaires par client."
+    },
+    {
+      "id": 648,
+      "name": "MatDash Free Tailwind Next.js Admin Template",
+      "author": "adminmart",
+      "date": "2026-11-25",
+      "url": "https://21st.dev/community/templates/matdash-free-tailwind-next-js-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/matdash-free-tailwind-next-js-admin-template/preview.jpg",
+      "description": "Dashboard Next.js + Tailwind gratuit et léger, base simple pour poser des cartes de KPIs téléphonie (QS, abandons, occupation) et des graphiques de chiffre d'affaires."
     }
   ],
   "rejected": [
@@ -1147,6 +1171,13 @@
       "author": "dhxwhy",
       "date": "2026-11-21",
       "reason": "Monochrome : uniquement les tokens shadcn par défaut (bg-card, bg-muted, bg-primary), sans verre ni accent coloré (règle « Coloré »). Ne plus récupérer."
+    },
+    {
+      "id": 45742,
+      "name": "Live Visitors Map",
+      "author": "lumesec",
+      "date": "2026-11-25",
+      "reason": "Monochrome : points gris et un seul accent (token --lumesec) sur bg-card shadcn par défaut (règle « Coloré »). Ne plus récupérer."
     }
   ]
 }
