@@ -787,6 +787,24 @@
       "style": "colore",
       "url": "https://21st.dev/@klyv-ui/components/sunburst-chart",
       "videoUrl": "https://cdn.21st.dev/user_registry_klyv-ui_1791308669867/sunburst-chart/default/video.1792153557075.mp4"
+    },
+    {
+      "id": 47113,
+      "name": "Car sales Dashboard",
+      "slug": "car-sales-dashboard",
+      "author": "Barely-Designer",
+      "date": "2026-11-26",
+      "folder": "components/2026-11-26_car-sales-dashboard",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "filters"
+      ],
+      "type": "sales-dashboard",
+      "style": "glass",
+      "url": "https://21st.dev/@Barely-Designer/components/car-sales-dashboard",
+      "videoUrl": "https://cdn.21st.dev/user_3GNGLQPR5JjlxbMszbnWcxMAxz7/car-sales-dashboard/default/video.1795427976841.mp4"
     }
   ],
   "templates": [
@@ -1149,6 +1167,15 @@
       "url": "https://21st.dev/community/templates/matdash-free-tailwind-next-js-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/matdash-free-tailwind-next-js-admin-template/preview.jpg",
       "description": "Dashboard Next.js + Tailwind gratuit et léger, base simple pour poser des cartes de KPIs téléphonie (QS, abandons, occupation) et des graphiques de chiffre d'affaires."
+    },
+    {
+      "id": 532,
+      "name": "Datta Able React Free Admin Template",
+      "author": "codedthemes",
+      "date": "2026-11-26",
+      "url": "https://21st.dev/community/templates/datta-able-react-free-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/datta-able-react-free-admin-template/preview.jpg",
+      "description": "Dashboard React gratuit avec widgets d'analyse prêts à l'emploi, pratique pour assembler rapidement une page de suivi du CA par client et des KPIs téléphonie (QS, taux d'abandon, occupation)."
     }
   ],
   "rejected": [
