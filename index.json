@@ -1176,6 +1176,15 @@
       "url": "https://21st.dev/community/templates/datta-able-react-free-admin-template",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/datta-able-react-free-admin-template/preview.jpg",
       "description": "Dashboard React gratuit avec widgets d'analyse prêts à l'emploi, pratique pour assembler rapidement une page de suivi du CA par client et des KPIs téléphonie (QS, taux d'abandon, occupation)."
+    },
+    {
+      "id": 491,
+      "name": "React Dashboard",
+      "author": "flatlogic",
+      "date": "2026-11-27",
+      "url": "https://21st.dev/community/templates/react-dashboard",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/react-dashboard/preview.jpg",
+      "description": "Starter React gratuit et léger (layout + composants de base), idéal comme squelette pour un tableau de bord CA/marge ou un suivi temps réel des KPIs téléphonie sans dépendances lourdes."
     }
   ],
   "rejected": [
