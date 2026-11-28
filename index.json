@@ -805,6 +805,24 @@
       "style": "glass",
       "url": "https://21st.dev/@Barely-Designer/components/car-sales-dashboard",
       "videoUrl": "https://cdn.21st.dev/user_3GNGLQPR5JjlxbMszbnWcxMAxz7/car-sales-dashboard/default/video.1795427976841.mp4"
+    },
+    {
+      "id": 47032,
+      "name": "Client Management CRM Hub",
+      "slug": "client-management-hub",
+      "author": "wrapcoders",
+      "date": "2026-11-28",
+      "folder": "components/2026-11-28_client-management-hub",
+      "categories": [
+        "dashboard",
+        "kpi",
+        "charts",
+        "navigation"
+      ],
+      "type": "crm-dashboard",
+      "style": "colore",
+      "url": "https://21st.dev/@wrapcoders/components/client-management-hub",
+      "videoUrl": "https://cdn.21st.dev/user_3Jr3Pok902qWg5RW7NgQa9OdjOg/client-management-hub/default/video.1795444549407.mp4"
     }
   ],
   "templates": [
@@ -1185,6 +1203,15 @@
       "url": "https://21st.dev/community/templates/react-dashboard",
       "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/react-dashboard/preview.jpg",
       "description": "Starter React gratuit et léger (layout + composants de base), idéal comme squelette pour un tableau de bord CA/marge ou un suivi temps réel des KPIs téléphonie sans dépendances lourdes."
+    },
+    {
+      "id": 449,
+      "name": "Spike Free Next.js Admin Template",
+      "author": "wrappixel",
+      "date": "2026-11-28",
+      "url": "https://21st.dev/community/templates/spike-free-next-js-admin-template",
+      "previewUrl": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/object/public/templates/user_2nElBLvklOKlAURm6W1PTu6yYFh/spike-free-next-js-admin-template/preview.jpg",
+      "description": "Base Next.js d'administration légère et réutilisable, pratique pour monter vite un portail de suivi du CA par client ou des KPIs téléphonie (QS, abandons, occupation)."
     }
   ],
   "rejected": [

@@ -68,6 +68,7 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-24 | GeoSales Order Dashboard | Dashboard · Tableaux · Navigation | glass | @wrapcoders | [geosales-order-dashboard](components/2026-11-24_geosales-order-dashboard) |
 | 2026-11-25 | Sunburst Chart | Graphiques | colore | @klyv-ui | [sunburst-chart](components/2026-11-25_sunburst-chart) |
 | 2026-11-26 | Car sales Dashboard | Dashboard · KPI · Graphiques · Filtres | glass | @Barely-Designer | [car-sales-dashboard](components/2026-11-26_car-sales-dashboard) |
+| 2026-11-28 | Client Management CRM Hub | Dashboard · KPI · Graphiques · Navigation | colore | @wrapcoders | [client-management-hub](components/2026-11-28_client-management-hub) |
 
 ## Templates gratuits
 
@@ -115,3 +116,4 @@ Ces composants sont en React, Tailwind et shadcn/ui, la plupart avec Recharts. L
 | 2026-11-25 | MatDash Free Tailwind Next.js Admin Template | @adminmart | [matdash-free-tailwind-next-js-admin-template](https://21st.dev/community/templates/matdash-free-tailwind-next-js-admin-template) |
 | 2026-11-26 | Datta Able React Free Admin Template | @codedthemes | [datta-able-react-free-admin-template](https://21st.dev/community/templates/datta-able-react-free-admin-template) |
 | 2026-11-27 | React Dashboard | @flatlogic | [react-dashboard](https://21st.dev/community/templates/react-dashboard) |
+| 2026-11-28 | Spike Free Next.js Admin Template | @wrappixel | [spike-free-next-js-admin-template](https://21st.dev/community/templates/spike-free-next-js-admin-template) |
